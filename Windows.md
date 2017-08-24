@@ -4,21 +4,21 @@
 <div>&nbsp;</div>
 <div><strong>Nab&iacute;dka start:<br />
 </strong><img src="https://github.com/bedjan/mamka/raw/master/obrazky/sn%C3%ADmek13.png" alt="" /></div>
-![Windows start](https://github.com/bedjan/mamka/raw/master/obrazky/sn%C3%ADmek13.png)
+
 <div>&nbsp;</div>
 <div><strong>Windows vyp&iacute;n&aacute;n&iacute; a restart:<br />
-</strong><img src="http://bednarovark.byethost33.com/info/wp-content/uploads/2017/08/sn%C3%ADmek6.png" alt="" /></div>
+</strong><img src="https://github.com/bedjan/mamka/raw/master/obrazky/sn%C3%ADmek6.png" alt="" /></div>
 <div>&nbsp;</div>
 <div><strong>Plocha, start, doln&iacute; li&scaron;ta s programy, syst&eacute;mov&aacute; li&scaron;ta:<br />
-</strong><img src="http://bednarovark.byethost33.com/info/wp-content/uploads/2017/08/sn%C3%ADmek7.png" alt="" /></div>
+</strong><img src="https://github.com/bedjan/mamka/raw/master/obrazky/sn%C3%ADmek7.png" alt="" /></div>
 <div>&nbsp;</div>
 <div><strong>Start, doln&iacute; li&scaron;ta s programy:<br />
-</strong><img src="http://bednarovark.byethost33.com/info/wp-content/uploads/2017/08/sn%C3%ADmek8-1.png" alt="" /></div>
+</strong><img src="https://github.com/bedjan/mamka/raw/master/obrazky/sn%C3%ADmek8-1.png" alt="" /></div>
 <div>&nbsp;</div>
 <div><strong>Start, doln&iacute; li&scaron;ta s programy, syst&eacute;mov&aacute; li&scaron;ta:<br />
 <br type="_moz" />
 </strong></div>
-<div><img src="http://bednarovark.byethost33.com/info/wp-content/uploads/2017/08/sn%C3%ADmek15.png" alt="" /></div>
+<div><img src="https://raw.githubusercontent.com/bedjan/mamka/master/obrazky/sn%C3%ADmek14.png" alt="" /></div>
 <div>&nbsp;</div>
 <div><strong>Hled&aacute;n&iacute; programu ve startu:<br />
 </strong><img src="http://bednarovark.byethost33.com/info/wp-content/uploads/2017/08/sn%C3%ADmek14.png" alt="" /></div>
