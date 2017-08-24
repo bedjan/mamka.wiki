@@ -1,0 +1,187 @@
+<div>
+<div space="">
+<div>
+<div right-side="" col-sm-8="">
+<div col-sm-12="">
+<div status-publish="" type-page="" page="" id="post-122">
+<div>
+<div><b><font size="5">Seznam.cz, seznam.cz email</font></b>
+<div>
+<div><a rel="nofollow" title="https://www.seznam.cz/" target="_blank" href="https://www.seznam.cz/">Seznam.cz</a></div>
+<div><a rel="nofollow" title="https://login.szn.cz/bad-credentials?username=%40seznam.cz" target="_blank" href="https://login.szn.cz/bad-credentials?username=%40seznam.cz">Seznam.cz přihl&aacute;&scaron;en&iacute; do emailu</a></div>
+</div>
+<div id="seznamcz_n&aacute;vody"><b><font size="4">Seznam.cz ( n&aacute;vody )</font></b></div>
+<div>
+<div><a rel="nofollow" title="https://napoveda.seznam.cz/cz/login/prihlaseni-seznam-ucet/" target="_blank" href="https://napoveda.seznam.cz/cz/login/prihlaseni-seznam-ucet/">N&aacute;vod jak na email seznam.cz</a></div>
+<div><a rel="nofollow" title="https://www.youtube.com/watch?v=SrAhnLeqFjs" target="_blank" yt2p-link="" href="https://www.youtube.com/watch?v=SrAhnLeqFjs">Jak se přihl&aacute;sit do emailu seznam.cz &ndash; videon&aacute;vod</a></div>
+<div><a rel="nofollow" title="https://www.youtube.com/watch?v=-_eku9c9vvI" target="_blank" yt2p-link="" href="https://www.youtube.com/watch?v=-_eku9c9vvI">Jak pracovat s email seznam.cz &ndash; videon&aacute;vod</a></div>
+<div><strong>Google:</strong></div>
+<div><a rel="nofollow" title="https://www.google.com/intl/cs_cz/insidesearch/tipstricks/all.html" target="_blank" href="https://www.google.com/intl/cs_cz/insidesearch/tipstricks/all.html">Jak hledat na google n&aacute;vody</a></div>
+<div><a rel="nofollow" title="http://www.romanhynek.cz/ruzne/ostatni/misc_google.htm" target="_blank" href="http://www.romanhynek.cz/ruzne/ostatni/misc_google.htm">Google pokročil&eacute; hled&aacute;n&iacute;</a></div>
+<div><strong>Datovka:</strong></div>
+<div><a rel="nofollow" title="https://www.mojedatovaschranka.cz/as/login?uri=https%3a%2f%2fwww.mojedatovaschranka.cz%2fportal%2fISDS%2f&amp;status=NCOO" target="_blank" href="https://www.mojedatovaschranka.cz/as/login?uri=https%3a%2f%2fwww.mojedatovaschranka.cz%2fportal%2fISDS%2f&amp;status=NCOO">Datov&aacute; schr&aacute;nka</a></div>
+<div><a rel="nofollow" title="https://cert.czechpoint.cz/as/login?uri=https%3a%2f%2fcert.czechpoint.cz%2fczechpoint%2fprivate%2fvkladatel%2fsablony&amp;status=NCOO" target="_blank" href="https://cert.czechpoint.cz/as/login?uri=https%3a%2f%2fcert.czechpoint.cz%2fczechpoint%2fprivate%2fvkladatel%2fsablony&amp;status=NCOO">Czech point</a></div>
+<div><a rel="nofollow" title="https://www.czechpoint.cz/portaluzivatele/p/login;jsessionid=116F1A3883BD7202F583E1BD77D3590A" target="_blank" href="https://www.czechpoint.cz/portaluzivatele/p/login;jsessionid=116F1A3883BD7202F583E1BD77D3590A">Czech point &ndash; administrace</a></div>
+<div><a rel="nofollow" title="https://labs.nic.cz/cs/datovka.html" target="_blank" href="https://labs.nic.cz/cs/datovka.html">Datovka CZ.NIC</a></div>
+<div><a rel="nofollow" title="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/manual" target="_blank" href="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/manual">Manu&aacute;l datovka</a></div>
+<div><a rel="nofollow" title="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help" target="_blank" href="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help">FAQ datovka</a></div>
+<div><strong>Babička:</strong><br />
+<a rel="nofollow" title="https://www.innogy24.cz/registrace/domacnost" target="_blank" href="https://www.innogy24.cz/registrace/domacnost">Innogy &ndash; registrace dom&aacute;cnosti &ndash; neffe706 &lt;at&gt; seznam.cz</a></div>
+<div><strong>Lexmark &ndash; tisk&aacute;rna:</strong></div>
+<div><a rel="nofollow" title="http://10.0.0.140/" target="_blank" href="http://10.0.0.140/">Lexmark nastaveni online</a></div>
+<div><a rel="nofollow" title="http://support.lexmark.com/index?locale=CS&amp;page=product&amp;userlocale=CS_CZ&amp;productCode=LEXMARK_CX310&amp;focusedTab=PUBLICATIONS#1" target="_blank" href="http://support.lexmark.com/index?locale=CS&amp;page=product&amp;userlocale=CS_CZ&amp;productCode=LEXMARK_CX310&amp;focusedTab=PUBLICATIONS#1">Lexmark CX310dn &ndash; technick&aacute; podpora</a></div>
+<div><a rel="nofollow" title="http://publications.lexmark.com/publications/lexmark_hardware/CX31x/UG/pdf/Lexmark_CX31x_UsersGuide_cs.pdf" target="_blank" href="http://publications.lexmark.com/publications/lexmark_hardware/CX31x/UG/pdf/Lexmark_CX31x_UsersGuide_cs.pdf">Lexmark CX310dn &ndash; n&aacute;vod</a></div>
+<div><strong>Ostatn&iacute;:</strong></div>
+<div id="evidenc&iacute;_veřejn&eacute;_spr&aacute;vy"><b><font size="5">Evidenc&iacute; veřejn&eacute; spr&aacute;vy</font></b></div>
+<div>
+<div><a rel="nofollow" title="http://wwwinfo.mfcr.cz/ares/ares_es.html.cz" target="_blank" href="http://wwwinfo.mfcr.cz/ares/ares_es.html.cz">Ares</a></div>
+</div>
+<div id="soudy_a_zastupitelstv&iacute;"><b><font size="5">Soudy a zastupitelstv&iacute;</font></b></div>
+<div>
+<div><a rel="nofollow" title="http://portal.justice.cz/Justice2/Uvod/Uvod.aspx" target="_blank" href="http://portal.justice.cz/Justice2/Uvod/Uvod.aspx">Justice.cz</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/Justice2/Uvod/Soudy.aspx" target="_blank" href="http://portal.justice.cz/Justice2/Uvod/Soudy.aspx">Přehled soudů</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/Justice2/uvod/StatniZast.aspx" target="_blank" href="http://portal.justice.cz/Justice2/uvod/StatniZast.aspx">Přehled st&aacute;tn&iacute;ch zastupitelstv&iacute;</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/Justice2/Zastupci/zastupci.html" target="_blank" href="http://portal.justice.cz/Justice2/Zastupci/zastupci.html">Přehled st&aacute;tn&iacute;ch z&aacute;stupců</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/Justice2/soud/soud.aspx?j=193&amp;o=183&amp;k=1844" target="_blank" href="http://portal.justice.cz/Justice2/soud/soud.aspx?j=193&amp;o=183&amp;k=1844">Okresn&iacute; soud v Rychnově nad Kněžnou</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/Justice2/Soud/soud.aspx?j=206&amp;o=196&amp;k=1961" target="_blank" href="http://portal.justice.cz/Justice2/Soud/soud.aspx?j=206&amp;o=196&amp;k=1961">Okresn&iacute; soud v &Uacute;st&iacute; nad Orlic&iacute;</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/Justice2/soud/soud.aspx?o=152&amp;j=162&amp;k=1565" target="_blank" href="http://portal.justice.cz/Justice2/soud/soud.aspx?o=152&amp;j=162&amp;k=1565">Okresn&iacute; soud v N&aacute;chodě</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/Justice2/soud/soud.aspx?j=143&amp;o=133&amp;kat=1394&amp;d=10842" target="_blank" href="http://portal.justice.cz/Justice2/soud/soud.aspx?j=143&amp;o=133&amp;kat=1394&amp;d=10842">Okresn&iacute; soud v Hradci Kr&aacute;lov&eacute;</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/Justice2/soud/soud.aspx?o=193&amp;j=203&amp;k=1934&amp;d=14797" target="_blank" href="http://portal.justice.cz/Justice2/soud/soud.aspx?o=193&amp;j=203&amp;k=1934&amp;d=14797">Okresn&iacute; soud v Trutnově</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/Justice2/soud/soud.aspx?o=188&amp;j=198&amp;k=1889" target="_blank" href="http://portal.justice.cz/Justice2/soud/soud.aspx?o=188&amp;j=198&amp;k=1889">Okresn&iacute; soud ve Svitav&aacute;ch</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/Justice2/soud/soud.aspx?j=194&amp;o=184&amp;kat=1853&amp;d=8735" target="_blank" href="http://portal.justice.cz/Justice2/soud/soud.aspx?j=194&amp;o=184&amp;kat=1853&amp;d=8735">Okresn&iacute; soud v Semilech</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/Justice2/soud/soud.aspx?o=158&amp;j=168&amp;k=1619" target="_blank" href="http://portal.justice.cz/Justice2/soud/soud.aspx?o=158&amp;j=168&amp;k=1619">Okresn&iacute; soud v Pardubic&iacute;ch</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/Justice2/soud/soud.aspx?o=136&amp;j=146&amp;k=1421" target="_blank" href="http://portal.justice.cz/Justice2/soud/soud.aspx?o=136&amp;j=146&amp;k=1421">Okresn&iacute; soud v Jič&iacute;ně</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/Justice2/soud/soud.aspx?o=131&amp;j=141&amp;k=1376" target="_blank" href="http://portal.justice.cz/Justice2/soud/soud.aspx?o=131&amp;j=141&amp;k=1376">Okresn&iacute; soud v Havl&iacute;čkově Brodě</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/Justice2/Soud/soud.aspx?o=127&amp;j=137&amp;k=1340" target="_blank" href="http://portal.justice.cz/Justice2/Soud/soud.aspx?o=127&amp;j=137&amp;k=1340">Okresn&iacute; soud v Chrudimi</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/justice2/soud/soud.aspx?o=11&amp;j=21&amp;k=265" target="_blank" href="http://portal.justice.cz/justice2/soud/soud.aspx?o=11&amp;j=21&amp;k=265">Krajsk&eacute; st&aacute;tn&iacute; zastupitelstv&iacute; v Hradci<br />
+Kr&aacute;lov&eacute;</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/justice2/soud/soud.aspx?j=57&amp;o=47&amp;k=620" target="_blank" href="http://portal.justice.cz/justice2/soud/soud.aspx?j=57&amp;o=47&amp;k=620">Okresn&iacute; st&aacute;tn&iacute; zastupitelstv&iacute; v Hradci Kr&aacute;lov&eacute;</a></div>
+</div>
+<div id="z&aacute;kony"><b><font size="5">Z&aacute;kony</font></b></div>
+<div>
+<div><a rel="nofollow" title="https://www.zakonyprolidi.cz/" target="_blank" href="https://www.zakonyprolidi.cz/">Z&aacute;kony pro lidi</a></div>
+<div><a rel="nofollow" title="https://portal.gov.cz/app/zakony/?path=/portal/obcan/" target="_blank" href="https://portal.gov.cz/app/zakony/?path=/portal/obcan/">Port&aacute;l veřejn&eacute; spr&aacute;vy</a></div>
+<div><a rel="nofollow" title="http://business.center.cz/business/pravo/zakony/" target="_blank" href="http://business.center.cz/business/pravo/zakony/">Business center</a></div>
+<div><a rel="nofollow" title="http://zakony-online.cz/" target="_blank" href="http://zakony-online.cz/">Ley.cz</a></div>
+<div><a rel="nofollow" title="http://www.mvcr.cz/clanek/sbirka-zakonu.aspx" target="_blank" href="http://www.mvcr.cz/clanek/sbirka-zakonu.aspx">MV CR</a></div>
+<div><a rel="nofollow" title="http://www.zakony.cz/" target="_blank" href="http://www.zakony.cz/">Zakony.cz</a></div>
+<div><a rel="nofollow" title="http://zakony.kurzy.cz/" target="_blank" href="http://zakony.kurzy.cz/">Kurzy.cz</a></div>
+<div><a rel="nofollow" title="http://zakony.centrum.cz/" target="_blank" href="http://zakony.centrum.cz/">Centrum.cz</a></div>
+</div>
+<div id="tv_online"><b><font size="5">TV online</font></b></div>
+<div>
+<div><a rel="nofollow" title="http://www.tvprogram.cz/index.php?P_id_kategorie=56456&amp;P_soubor=televize%2Findex.php%3F%26zobrazeni%3D%26typprg_pouze%3D%26casod%3D-1%26typzanr%3D" target="_blank" href="http://www.tvprogram.cz/index.php?P_id_kategorie=56456&amp;P_soubor=televize%2Findex.php%3F%26zobrazeni%3D%26typprg_pouze%3D%26casod%3D-1%26typzanr%3D">TV program</a></div>
+<div><a rel="nofollow" title="http://www.ceskatelevize.cz/ivysilani/podle-data-vysilani" target="_blank" href="http://www.ceskatelevize.cz/ivysilani/podle-data-vysilani">ČT pořady online podle data</a></div>
+<div><a rel="nofollow" title="http://www.ceskatelevize.cz/porady/a-z/" target="_blank" href="http://www.ceskatelevize.cz/porady/a-z/">Česk&aacute; televize online pořady</a></div>
+<div><a rel="nofollow" title="http://novaplus.nova.cz/" target="_blank" href="http://novaplus.nova.cz/">Novaplus &ndash; Nova pořady online</a></div>
+<div><a rel="nofollow" title="http://play.iprima.cz/" target="_blank" href="http://play.iprima.cz/"> Prima online</a></div>
+<div><a rel="nofollow" title="https://video.aktualne.cz/dvtv/?redirected=1485878604" target="_blank" href="https://video.aktualne.cz/dvtv/?redirected=1485878604">DVTV &ndash; Drtinov&aacute; a Veselovsk&yacute;</a></div>
+<div><a rel="nofollow" title="http://hlidacipes.org/" target="_blank" href="http://hlidacipes.org/"> Žurnalistika ve veřejn&eacute;m z&aacute;jmu</a></div>
+<div><a rel="nofollow" title="https://www.stream.cz/porady/praha-vs-prachy" target="_blank" href="https://www.stream.cz/porady/praha-vs-prachy">Praha vs. prachy</a></div>
+<div><a rel="nofollow" title="http://slagrtv.cz/zive" target="_blank" href="http://slagrtv.cz/zive">&Scaron;l&aacute;gr TV živě</a></div>
+</div>
+<div id="zpr&aacute;vy"><b><font size="5">Zpr&aacute;vy</font></b></div>
+<div>
+<div><a rel="nofollow" title="http://www.ceskatelevize.cz/ct24/ct24" target="_blank" href="http://www.ceskatelevize.cz/ct24/ct24"> ČT24</a></div>
+<div><a rel="nofollow" title="https://news.google.cz/" target="_blank" href="https://news.google.cz/">Google</a></div>
+<div><a rel="nofollow" title="http://zpravy.idnes.cz/" target="_blank" href="http://zpravy.idnes.cz/">Idnes</a></div>
+<div><a rel="nofollow" title="https://www.novinky.cz/denni-tisk?sectionId=901&amp;id=18439914" target="_blank" href="https://www.novinky.cz/denni-tisk?sectionId=901&amp;id=18439914">Novinky.cz</a></div>
+<div><a rel="nofollow" title="http://tn.nova.cz/" target="_blank" href="http://tn.nova.cz/">Tv Nova</a></div>
+<div><a rel="nofollow" title="http://www.parlamentnilisty.cz/zpravy" target="_blank" href="http://www.parlamentnilisty.cz/zpravy">Parlamentn&iacute; listy</a></div>
+<div><a rel="nofollow" title="http://www.rozhlas.cz/zpravy/portal/" target="_blank" href="http://www.rozhlas.cz/zpravy/portal/">Česk&yacute; rozhlas zpr&aacute;vy</a></div>
+<div><a rel="nofollow" title="http://www.blesk.cz/zpravy" target="_blank" href="http://www.blesk.cz/zpravy">Blesk.cz</a></div>
+<div><a rel="nofollow" title="http://www.e15.cz/" target="_blank" href="http://www.e15.cz/">Ekonomick&eacute; e15.cz</a></div>
+<div><a rel="nofollow" title="http://www.reflex.cz/zpravy" target="_blank" href="http://www.reflex.cz/zpravy">Reflex</a></div>
+</div>
+<div id="odkazy_ak"><b><font size="5">Odkazy AK</font></b></div>
+<div id="soudy_česk&eacute;_republiky"><b><font size="4">Soudy Česk&eacute; republiky</font></b></div>
+<div>
+<div><a rel="nofollow" title="http://www.justice.cz" target="_blank" href="http://www.justice.cz">Ofici&aacute;ln&iacute; server česk&eacute;ho soudnictv&iacute;</a></div>
+<div><a rel="nofollow" title="http://portal.justice.cz/justice2/uvod/Soudy.aspx" target="_blank" href="http://portal.justice.cz/justice2/uvod/Soudy.aspx">Obecn&eacute; soudy</a></div>
+<div><a rel="nofollow" title="http://www.nsoud.cz/" target="_blank" href="http://www.nsoud.cz/">Nejvy&scaron;&scaron;&iacute; soud ČR</a></div>
+<div><a rel="nofollow" title="http://www.nssoud.cz/Uvod/art/1" target="_blank" href="http://www.nssoud.cz/Uvod/art/1">Nejvy&scaron;&scaron;&iacute; spr&aacute;vn&iacute; soud ČR</a></div>
+<div><a rel="nofollow" title="http://www.usoud.cz/" target="_blank" href="http://www.usoud.cz/">&Uacute;stavn&iacute; soud ČR</a></div>
+</div>
+<div id="veřejn&eacute;_informačn&iacute;_port&aacute;ly"><b><font size="4">Veřejn&eacute; informačn&iacute; port&aacute;ly</font></b></div>
+<div>
+<div><a rel="nofollow" title="http://portal.justice.cz/justice2/uvod/uvod.aspx" target="_blank" href="http://portal.justice.cz/justice2/uvod/uvod.aspx">Obchodn&iacute; rejstř&iacute;k ČR</a></div>
+<div><a rel="nofollow" title="http://portal.gov.cz" target="_blank" href="http://portal.gov.cz">Port&aacute;l veřejn&eacute; spr&aacute;vy ČR</a></div>
+<div><a rel="nofollow" title="http://nahlizenidokn.cuzk.cz/" target="_blank" href="http://nahlizenidokn.cuzk.cz/">Katastr nemovitost&iacute; ČR</a></div>
+<div><a rel="nofollow" title="http://www.rzp.cz" target="_blank" href="http://www.rzp.cz">Živnostensk&yacute; rejstř&iacute;k</a></div>
+<div><a rel="nofollow" title="http://www.czechpoint.cz" target="_blank" href="http://www.czechpoint.cz">Czech POINT</a></div>
+<div><a rel="nofollow" title="http://wwwinfo.mfcr.cz/ares/ares.html.cz" target="_blank" href="http://wwwinfo.mfcr.cz/ares/ares.html.cz">ARES &amp;amp; registr podnikatelů</a></div>
+<div><a rel="nofollow" title="http://www.cak.cz" target="_blank" href="http://www.cak.cz">Česk&aacute; advok&aacute;tn&iacute; komora</a></div>
+<div><a rel="nofollow" title="http://www.nkcr.cz" target="_blank" href="http://www.nkcr.cz">Not&aacute;řsk&aacute; komora ČR</a></div>
+<div><a rel="nofollow" title="http://www.upv.cz" target="_blank" href="http://www.upv.cz">&Uacute;řad průmyslov&eacute;ho vlastnictv&iacute;</a></div>
+<div><a rel="nofollow" title="http://ov.ihned.cz" target="_blank" href="http://ov.ihned.cz">Obchodn&iacute; věstn&iacute;k</a></div>
+<div><a rel="nofollow" title="http://www.justice.cz/cgi-bin/sqw1250.cgi/upkuk/s_i8.sqw" target="_blank" href="http://www.justice.cz/cgi-bin/sqw1250.cgi/upkuk/s_i8.sqw">Evidence &uacute;padců</a></div>
+<div><a rel="nofollow" title="https://isir.justice.cz/isir/common/index.do" target="_blank" href="https://isir.justice.cz/isir/common/index.do">Insolvenčn&iacute; rejstř&iacute;k</a></div>
+</div>
+<div id="datov&eacute;_schr&aacute;nky1"><b><font size="4">Datov&eacute; schr&aacute;nky</font></b></div>
+<div>
+<div><a rel="nofollow" title="https://seznam.gov.cz/ovm/welcome.do?ref=obcan" target="_blank" href="https://seznam.gov.cz/ovm/welcome.do?ref=obcan">Seznam datov&yacute;ch schr&aacute;nek</a></div>
+<div><a rel="nofollow" title="http://www.cak.cz/scripts/detail.php?id=7453" target="_blank" href="http://www.cak.cz/scripts/detail.php?id=7453">Datov&eacute; schr&aacute;nky a advok&aacute;ti &amp;#8211; jak na to</a></div>
+</div>
+<div id="port&aacute;l_veřejn&eacute;_spr&aacute;vy"><b><font size="4">Port&aacute;l veřejn&eacute; spr&aacute;vy</font></b></div>
+<div>
+<div><a rel="nofollow" title="http://portal.gov.cz/portal/mapa.html" target="_blank" href="http://portal.gov.cz/portal/mapa.html">Mapa str&aacute;nek</a></div>
+<div><a rel="nofollow" title="https://portal.gov.cz/app/zakony/dulezite.jsp?page=0&amp;src=dulezite&amp;rpp=100#local-content" target="_blank" href="https://portal.gov.cz/app/zakony/dulezite.jsp?page=0&amp;src=dulezite&amp;rpp=100#local-content">Z&aacute;kony</a></div>
+<div><a rel="nofollow" title="https://portal.gov.cz/portal/obcan/cph/" target="_blank" href="https://portal.gov.cz/portal/obcan/cph/">CzechPOINT</a></div>
+<div><a rel="nofollow" title="https://seznam.gov.cz/ovm/welcome.do?ref=obcan" target="_blank" href="https://seznam.gov.cz/ovm/welcome.do?ref=obcan">Seznam datov&yacute;ch schr&aacute;nek</a></div>
+</div>
+<div id="ostatn&iacute;"><b><font size="4">Ostatn&iacute;</font></b></div>
+<div>
+<div><a rel="nofollow" title="http://nalus.usoud.cz/" target="_blank" href="http://nalus.usoud.cz/">&Uacute;stavn&iacute; soud</a></div>
+<div><a rel="nofollow" title="http://www.nssoud.cz/main0col.aspx?cls=JudikaturaBasicSearch&amp;pageSource=0" target="_blank" href="http://www.nssoud.cz/main0col.aspx?cls=JudikaturaBasicSearch&amp;pageSource=0">Nejvy&scaron;&scaron;&iacute; spr&aacute;vn&iacute; soud</a></div>
+<div><a rel="nofollow" title="http://www.nsoud.cz/JudikaturaNS_new/ns_web.nsf/WebSpreadSearch" target="_blank" href="http://www.nsoud.cz/JudikaturaNS_new/ns_web.nsf/WebSpreadSearch">Nejvy&scaron;&scaron;&iacute; soud</a></div>
+<div><a rel="nofollow" title="http://aplikace.mvcr.cz/sbirka-zakonu/" target="_blank" href="http://aplikace.mvcr.cz/sbirka-zakonu/">Sb&iacute;rka z&aacute;konů s Sb&iacute;rka mezin&aacute;rodn&iacute;ch smluv</a></div>
+<div><a rel="nofollow" title="http://www.psp.cz/sqw/sbirka.sqw" target="_blank" href="http://www.psp.cz/sqw/sbirka.sqw">Z&aacute;kony s vazbou na sněmovn&iacute; tisky</a></div>
+<div><a rel="nofollow" title="http://www.psp.cz/sqw/sntisk.sqw" target="_blank" href="http://www.psp.cz/sqw/sntisk.sqw">Sněmovn&iacute; tisky</a></div>
+<div><a rel="nofollow" title="http://senat.cz/xqw/xervlet/pssenat/historie" target="_blank" href="http://senat.cz/xqw/xervlet/pssenat/historie">Sen&aacute;tn&iacute; tisky</a></div>
+<div><a rel="nofollow" title="http://www.psp.cz/sqw/hp.sqw?k=82" target="_blank" href="http://www.psp.cz/sqw/hp.sqw?k=82">Česk&eacute; sněmy a Společn&aacute; česko-slovensk&aacute; digit&aacute;ln&iacute; parlamentn&iacute; knihovna</a></div>
+<div><a rel="nofollow" title="https://apps.odok.cz/" target="_blank" href="https://apps.odok.cz/">N&aacute;vrhy z&aacute;konů a podz&aacute;konn&yacute;ch předpisů</a></div>
+<div><a rel="nofollow" title="http://www.mzv.cz/jnp/cz/vyhledavani_smluv/index.html" target="_blank" href="http://www.mzv.cz/jnp/cz/vyhledavani_smluv/index.html">Mezin&aacute;rodn&iacute; smlouvy</a></div>
+<div><a rel="nofollow" title="https://treaties.un.org/" target="_blank" href="https://treaties.un.org/">Na webu OSN</a></div>
+<div><a rel="nofollow" title="http://eur-lex.europa.eu/" target="_blank" href="http://eur-lex.europa.eu/">Evropsk&eacute; pr&aacute;vo</a></div>
+</div>
+<div id="youtube"><b><font size="6">Youtube</font></b></div>
+<div>
+<div><a rel="nofollow" title="https://www.youtube.com/?hl=cs&amp;gl=CZ" target="_blank" href="https://www.youtube.com/?hl=cs&amp;gl=CZ">Youtube</a></div>
+<div><a rel="nofollow" title="https://www.youtube.com/results?q=ulice&amp;sp=CAI%253D" target="_blank" href="https://www.youtube.com/results?q=ulice&amp;sp=CAI%253D">Ulice</a></div>
+<div><a rel="nofollow" title="https://www.youtube.com/results?search_query=ordinace" target="_blank" href="https://www.youtube.com/results?search_query=ordinace">Ordinace v RZ</a></div>
+<div><a rel="nofollow" title="https://www.youtube.com/results?search_query=specialist%C3%A9" target="_blank" href="https://www.youtube.com/results?search_query=specialist%C3%A9">Specialist&eacute;</a></div>
+<div><a rel="nofollow" title="https://www.youtube.com/user/SJKshow/playlists" target="_blank" href="https://www.youtube.com/user/SJKshow/playlists">Show Jana Krause</a></div>
+<div><a rel="nofollow" title="https://www.youtube.com/results?search_query=%C4%8Cetn%C3%ADci+z+Luha%C4%8Dovic" target="_blank" href="https://www.youtube.com/results?search_query=%C4%8Cetn%C3%ADci+z+Luha%C4%8Dovic">Četn&iacute;ci z Luhačovic</a></div>
+<div><a rel="nofollow" title="https://www.youtube.com/channel/UCw0r-s-EYO6hn8eRBm9a7Aw/videos" target="_blank" href="https://www.youtube.com/channel/UCw0r-s-EYO6hn8eRBm9a7Aw/videos">V&scaron;echnop&aacute;rty 2017</a></div>
+<div><a rel="nofollow" title="http://www.ceskatelevize.cz/porady/1148499747-sama-doma/dily/" target="_blank" href="http://www.ceskatelevize.cz/porady/1148499747-sama-doma/dily/">Sama doma</a></div>
+</div>
+</div>
+<div id="lavy"><b><font size="6">Lavy</font></b></div>
+<div>
+<div><strong>4.2.17</strong></div>
+<div><a rel="nofollow" title="https://go.myownconference.com/zafira" target="_blank" href="https://go.myownconference.com/zafira">Zafira přihl&aacute;&scaron;en&iacute;</a></div>
+<div><a rel="nofollow" title="http://www.zafira.sk/" target="_blank" href="http://www.zafira.sk/">Zafira informace</a></div>
+<div><a rel="nofollow" title="https://www.thermos-cz.cz/" target="_blank" href="https://www.thermos-cz.cz/">Skleněn&eacute; termosky</a></div>
+<div><a rel="nofollow" title="http://www.pust.cz/frame.php?load=pyramidy" target="_blank" href="http://www.pust.cz/frame.php?load=pyramidy">Ovlivněn&iacute; vody pomoc&iacute; pyramid</a></div>
+</div>
+<div id="ostatn&iacute;1"><b><font size="6">Ostatn&iacute;</font></b></div>
+<div>
+<div><a rel="nofollow" title="https://support.office.com/cs-cz/article/Porovn%C3%A1n%C3%AD-dokument%C5%AF-rozd%C3%ADl%C5%AF-pomoc%C3%AD-mo%C5%BEnosti-pr%C3%A1vn%C3%AD-porovn%C3%A1n%C3%AD-dbfc7351-4022-43a2-a0c4-54d1898702a0" target="_blank" href="https://support.office.com/cs-cz/article/Porovn%C3%A1n%C3%AD-dokument%C5%AF-rozd%C3%ADl%C5%AF-pomoc%C3%AD-mo%C5%BEnosti-pr%C3%A1vn%C3%AD-porovn%C3%A1n%C3%AD-dbfc7351-4022-43a2-a0c4-54d1898702a0">Word porovn&aacute;n&iacute; dokumentů</a></div>
+<div><a rel="nofollow" title="http://data.idnes.cz/g/eko/infografika_impregnace.html" target="_blank" href="http://data.idnes.cz/g/eko/infografika_impregnace.html">Impregnace obuvi a textilu</a></div>
+<div><a rel="nofollow" title="http://www.poslatsms.cz/" target="_blank" href="http://www.poslatsms.cz/">SMS zdarma</a></div>
+<div><a rel="nofollow" title="http://www.omko.cz/prijem-digitalni-televize-dvb-t/pardubicky-kraj/" target="_blank" href="http://www.omko.cz/prijem-digitalni-televize-dvb-t/pardubicky-kraj/">DVB T vys&iacute;lače</a></div>
+<div><a rel="nofollow" title="http://www.pokladyprirody.cz/3107-meridiany-a-jejich-popis" target="_blank" href="http://www.pokladyprirody.cz/3107-meridiany-a-jejich-popis">Akupunkturn&iacute; dr&aacute;hy</a></div>
+<div><a rel="nofollow" title="http://www.diochi.cz/meridiany/meridian-plic" target="_blank" href="http://www.diochi.cz/meridiany/meridian-plic">Meridiany</a></div>
+<div><a rel="nofollow" title="http://www.wikiskripta.eu/index.php/Lymfatick%C3%A1_uzlina" target="_blank" href="http://www.wikiskripta.eu/index.php/Lymfatick%C3%A1_uzlina">Limfatick&eacute; uzliny</a></div>
+<div><a rel="nofollow" title="http://www.wikiskripta.eu/index.php/Obecn%C3%A1_anatomie_m%C3%ADzn%C3%ADho_syst%C3%A9mu" target="_blank" href="http://www.wikiskripta.eu/index.php/Obecn%C3%A1_anatomie_m%C3%ADzn%C3%ADho_syst%C3%A9mu">Obecn&aacute; anatomie m&iacute;zn&iacute;ho syst&eacute;mu</a></div>
+<div><a rel="nofollow" title="http://www.drnatur.cz/lymfaticka-masaz.html" target="_blank" href="http://www.drnatur.cz/lymfaticka-masaz.html">Lymfatick&aacute; mas&aacute;ž</a></div>
+<div><a rel="nofollow" title="https://www.youtube.com/watch?v=BPe30Sn0Rkc" target="_blank" yt2p-link="" href="https://www.youtube.com/watch?v=BPe30Sn0Rkc">Lymfodren&aacute;ž nohou</a></div>
+<div><a rel="nofollow" title="http://www.ius-wiki.eu/obcanske-pravo/start" target="_blank" href="http://www.ius-wiki.eu/obcanske-pravo/start">Wiky studentů pr&aacute;vnick&yacute;ch fakult</a></div>
+<div><a rel="nofollow" title="http://lte.ctu.cz/pokryti/" target="_blank" href="http://lte.ctu.cz/pokryti/">Mapa pokryt&iacute; O2, T-mobile, Vodafone</a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
