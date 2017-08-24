@@ -4,7 +4,7 @@
 <div>&nbsp;</div>
 <div><strong>Nab&iacute;dka start:<br />
 </strong><img src="http://bednarovark.byethost33.com/info/wp-content/uploads/2017/08/sn%C3%ADmek13.png?i=1" alt="" /></div>
-![Windows start](https://github.com/bedjan/mamka/obrazky/snímek13.png)
+![Windows start](https://github.com/bedjan/mamka/raw/master/obrazky/sn%C3%ADmek13.png)
 <div>&nbsp;</div>
 <div><strong>Windows vyp&iacute;n&aacute;n&iacute; a restart:<br />
 </strong><img src="http://bednarovark.byethost33.com/info/wp-content/uploads/2017/08/sn%C3%ADmek6.png" alt="" /></div>
