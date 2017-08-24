@@ -1,4 +1,4 @@
-````<strong>Windows 7:</strong><br />
+<strong>Windows 7:</strong><br />
 <br />
 <div><a rel="noopener" target="_blank" href="http://fnsppresov.sk/informatika/manualy/Kniha_W7PP_final.pdf">Windows 7 n&aacute;vod ke stažen&iacute; v pdf</a></div>
 <div>&nbsp;</div>
