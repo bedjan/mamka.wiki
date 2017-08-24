@@ -1,9 +1,10 @@
-<strong>Windows 7:</strong><br />
+````<strong>Windows 7:</strong><br />
 <br />
 <div><a rel="noopener" target="_blank" href="http://fnsppresov.sk/informatika/manualy/Kniha_W7PP_final.pdf">Windows 7 n&aacute;vod ke stažen&iacute; v pdf</a></div>
 <div>&nbsp;</div>
 <div><strong>Nab&iacute;dka start:<br />
 </strong><img src="http://bednarovark.byethost33.com/info/wp-content/uploads/2017/08/sn%C3%ADmek13.png?i=1" alt="" /></div>
+![](http://bednarovark.byethost33.com/info/wp-content/uploads/2017/08/sn%C3%ADmek13.png?i=1)
 <div>&nbsp;</div>
 <div><strong>Windows vyp&iacute;n&aacute;n&iacute; a restart:<br />
 </strong><img src="http://bednarovark.byethost33.com/info/wp-content/uploads/2017/08/sn%C3%ADmek6.png" alt="" /></div>
