@@ -22,7 +22,9 @@
 <a title="https://labs.nic.cz/cs/datovka.html" target="_blank" href="https://labs.nic.cz/cs/datovka.html">Datovka CZ.NIC</a>
 <a title="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/manual" target="_blank" href="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/manual">Manu&aacute;l datovka</a>
 <a title="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help" target="_blank" href="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help">FAQ datovka</a>
-<strong>Babička:</strong><br />
+
+<strong>Babička:</strong>
+
 <a title="https://www.innogy24.cz/registrace/domacnost" target="_blank" href="https://www.innogy24.cz/registrace/domacnost">Innogy &ndash; registrace dom&aacute;cnosti &ndash; neffe706 &lt;at&gt; seznam.cz</a>
 
 <strong>Lexmark &ndash; tisk&aacute;rna:</strong>
@@ -31,9 +33,8 @@
 <a title="http://support.lexmark.com/index?locale=CS&amp;page=product&amp;userlocale=CS_CZ&amp;productCode=LEXMARK_CX310&amp;focusedTab=PUBLICATIONS#1" target="_blank" href="http://support.lexmark.com/index?locale=CS&amp;page=product&amp;userlocale=CS_CZ&amp;productCode=LEXMARK_CX310&amp;focusedTab=PUBLICATIONS#1">Lexmark CX310dn &ndash; technick&aacute; podpora</a>
 <a title="http://publications.lexmark.com/publications/lexmark_hardware/CX31x/UG/pdf/Lexmark_CX31x_UsersGuide_cs.pdf" target="_blank" href="http://publications.lexmark.com/publications/lexmark_hardware/CX31x/UG/pdf/Lexmark_CX31x_UsersGuide_cs.pdf">Lexmark CX310dn &ndash; n&aacute;vod</a>
 
-<strong>Ostatn&iacute;:</strong>
 
-<div id="evidenc&iacute;_veřejn&eacute;_spr&aacute;vy"><b>Evidenc&iacute; veřejn&eacute; spr&aacute;vy</font></b>
+<b>Evidenc&iacute; veřejn&eacute; spr&aacute;vy</b>
 
 <a title="http://wwwinfo.mfcr.cz/ares/ares_es.html.cz" target="_blank" href="http://wwwinfo.mfcr.cz/ares/ares_es.html.cz">Ares</a>
 
@@ -94,8 +95,8 @@ Kr&aacute;lov&eacute;</a>
 <a title="http://www.e15.cz/" target="_blank" href="http://www.e15.cz/">Ekonomick&eacute; e15.cz</a>
 <a title="http://www.reflex.cz/zpravy" target="_blank" href="http://www.reflex.cz/zpravy">Reflex</a>
 
-<div id="odkazy_ak"><b>Odkazy AK</font></b>
-<div id="soudy_česk&eacute;_republiky"><b>Soudy Česk&eacute; republiky</font></b>
+
+<b>Soudy Česk&eacute; republiky</b>
 
 <a title="http://www.justice.cz" target="_blank" href="http://www.justice.cz">Ofici&aacute;ln&iacute; server česk&eacute;ho soudnictv&iacute;</a>
 <a title="http://portal.justice.cz/justice2/uvod/Soudy.aspx" target="_blank" href="http://portal.justice.cz/justice2/uvod/Soudy.aspx">Obecn&eacute; soudy</a>
