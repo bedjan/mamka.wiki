@@ -25,7 +25,7 @@
 
 <strong>Babička:</strong>
 
-<a title="https://www.innogy24.cz/registrace/domacnost" target="_blank" href="https://www.innogy24.cz/registrace/domacnost">Innogy &ndash; registrace dom&aacute;cnosti &ndash; neffe706 &lt;at&gt; seznam.cz</a>
+<a title="https://www.innogy24.cz/prihlaseni/index" target="_blank" href="https://www.innogy24.cz/registrace/domacnost">Innogy – přihlášení domácnosti pro uživatele "neffe706" - pošta chodí na &ndash; neffe706 &lt;at&gt; seznam.cz (Pejsek_cislo_+</a>
 
 <strong>Lexmark &ndash; tisk&aacute;rna:</strong>
 
