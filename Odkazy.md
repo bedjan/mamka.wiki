@@ -8,10 +8,14 @@
 <a title="https://napoveda.seznam.cz/cz/login/prihlaseni-seznam-ucet/" target="_blank" href="https://napoveda.seznam.cz/cz/login/prihlaseni-seznam-ucet/">N&aacute;vod jak na email seznam.cz</a>
 <a title="https://www.youtube.com/watch?v=SrAhnLeqFjs" target="_blank" yt2p-link="" href="https://www.youtube.com/watch?v=SrAhnLeqFjs">Jak se přihl&aacute;sit do emailu seznam.cz &ndash; videon&aacute;vod</a>
 <a title="https://www.youtube.com/watch?v=-_eku9c9vvI" target="_blank" yt2p-link="" href="https://www.youtube.com/watch?v=-_eku9c9vvI">Jak pracovat s email seznam.cz &ndash; videon&aacute;vod</a>
+
 <strong>Google:</strong>
+
 <a title="https://www.google.com/intl/cs_cz/insidesearch/tipstricks/all.html" target="_blank" href="https://www.google.com/intl/cs_cz/insidesearch/tipstricks/all.html">Jak hledat na google n&aacute;vody</a>
 <a title="http://www.romanhynek.cz/ruzne/ostatni/misc_google.htm" target="_blank" href="http://www.romanhynek.cz/ruzne/ostatni/misc_google.htm">Google pokročil&eacute; hled&aacute;n&iacute;</a>
+
 <strong>Datovka:</strong>
+
 <a title="https://www.mojedatovaschranka.cz/as/login?uri=https%3a%2f%2fwww.mojedatovaschranka.cz%2fportal%2fISDS%2f&amp;status=NCOO" target="_blank" href="https://www.mojedatovaschranka.cz/as/login?uri=https%3a%2f%2fwww.mojedatovaschranka.cz%2fportal%2fISDS%2f&amp;status=NCOO">Datov&aacute; schr&aacute;nka</a>
 <a title="https://cert.czechpoint.cz/as/login?uri=https%3a%2f%2fcert.czechpoint.cz%2fczechpoint%2fprivate%2fvkladatel%2fsablony&amp;status=NCOO" target="_blank" href="https://cert.czechpoint.cz/as/login?uri=https%3a%2f%2fcert.czechpoint.cz%2fczechpoint%2fprivate%2fvkladatel%2fsablony&amp;status=NCOO">Czech point</a>
 <a title="https://www.czechpoint.cz/portaluzivatele/p/login;jsessionid=116F1A3883BD7202F583E1BD77D3590A" target="_blank" href="https://www.czechpoint.cz/portaluzivatele/p/login;jsessionid=116F1A3883BD7202F583E1BD77D3590A">Czech point &ndash; administrace</a>
@@ -20,11 +24,15 @@
 <a title="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help" target="_blank" href="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help">FAQ datovka</a>
 <strong>Babička:</strong><br />
 <a title="https://www.innogy24.cz/registrace/domacnost" target="_blank" href="https://www.innogy24.cz/registrace/domacnost">Innogy &ndash; registrace dom&aacute;cnosti &ndash; neffe706 &lt;at&gt; seznam.cz</a>
+
 <strong>Lexmark &ndash; tisk&aacute;rna:</strong>
+
 <a title="http://10.0.0.140/" target="_blank" href="http://10.0.0.140/">Lexmark nastaveni online</a>
 <a title="http://support.lexmark.com/index?locale=CS&amp;page=product&amp;userlocale=CS_CZ&amp;productCode=LEXMARK_CX310&amp;focusedTab=PUBLICATIONS#1" target="_blank" href="http://support.lexmark.com/index?locale=CS&amp;page=product&amp;userlocale=CS_CZ&amp;productCode=LEXMARK_CX310&amp;focusedTab=PUBLICATIONS#1">Lexmark CX310dn &ndash; technick&aacute; podpora</a>
 <a title="http://publications.lexmark.com/publications/lexmark_hardware/CX31x/UG/pdf/Lexmark_CX31x_UsersGuide_cs.pdf" target="_blank" href="http://publications.lexmark.com/publications/lexmark_hardware/CX31x/UG/pdf/Lexmark_CX31x_UsersGuide_cs.pdf">Lexmark CX310dn &ndash; n&aacute;vod</a>
+
 <strong>Ostatn&iacute;:</strong>
+
 <div id="evidenc&iacute;_veřejn&eacute;_spr&aacute;vy"><b>Evidenc&iacute; veřejn&eacute; spr&aacute;vy</font></b>
 
 <a title="http://wwwinfo.mfcr.cz/ares/ares_es.html.cz" target="_blank" href="http://wwwinfo.mfcr.cz/ares/ares_es.html.cz">Ares</a>
@@ -151,7 +159,6 @@ Kr&aacute;lov&eacute;</a>
 
 <b>Lavy</font></b>
 
-<strong>4.2.17</strong>
 <a title="https://go.myownconference.com/zafira" target="_blank" href="https://go.myownconference.com/zafira">Zafira přihl&aacute;&scaron;en&iacute;</a>
 <a title="http://www.zafira.sk/" target="_blank" href="http://www.zafira.sk/">Zafira informace</a>
 <a title="https://www.thermos-cz.cz/" target="_blank" href="https://www.thermos-cz.cz/">Skleněn&eacute; termosky</a>
