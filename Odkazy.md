@@ -1,3 +1,18 @@
+<h5>Advokacie</h5>
+
+
+<a href="http://www.cak.cz/" target="_blank" ">Advokátní komora</a>
+
+<a href="http://www.cak.cz/scripts/detail.php?id=3451" target="_blank">Advokátní komora - konverze</a>
+
+<a href="http://vyhledavac.cak.cz/?loadLastEntries=True" target="_blank">Advokátní komora - vyhledávání</a>
+
+<a href="http://www.cak.cz/scripts/detail.php?id=9013" target="_blank">Advokátní komora - zápis změny</a>
+
+<a href="http://www.cak.cz/scripts/detail.php?id=13111" target="_blank">Advokátní komora - užitečné odkazy</a>
+
+
+
 <h5>Seznam.cz, seznam.cz email</h5>
 
 
@@ -41,6 +56,14 @@
 <a title="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/manual" target="_blank" href="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/manual">Manu&aacute;l datovka</a>
 
 <a title="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help" target="_blank" href="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help">FAQ datovka</a>
+
+<h5>Weby Ak JUDr. Zdenka Bednářová</h5>
+
+<a href="http://bednarova.rk.sweb.cz/" target="_blank">Web1 Ak JUDr. Zdenka Bednářová</a>
+
+<a href="http://bednarovark.euweb.cz/" target="_blank">Web2 Ak JUDr. Zdenka Bednářová</a>
+
+
 
 <h5>Pošta:</h5>
 
@@ -313,7 +336,15 @@ Kr&aacute;lov&eacute;</a>
 
 <a href="chrome://flags/#show-saved-copy" target="_blank">Chrome nastavení</a>
 
+<h5>Ostatní</h5>
 
+<a href="http://obase.cz/kdyz-musite-do-vezeni/__mukl-servis/" target="_blank">Pro vězně</a>
+
+<a href="http://vscr.cz/" target="_blank">Vězeňská služba</a>
+
+<a href="https://www.dropbox.com/sh/u0qo1rty1lwrecz/AABU60xIH0s56Lr1wNyZT4-sa?dl=0" target="_blank">Knihy</a>
+
+<a href="http://www.dopravniinfodnes.cz/typ-prace-na-silnici/hledat-nehody-rychnov-nad-kneznou/" target="_blank">Dopravní informace - Rychnov nad kněžnou,..</a>
 
 
 
