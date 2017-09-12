@@ -26,6 +26,10 @@
 
 <strong>Datovka:</strong>
 
+
+<a href="https://seznam.gov.cz/ovm/welcome.do" target="_blank">Datovka -
+ vyhledávání subjektů</a>
+
 <a title="https://www.mojedatovaschranka.cz/as/login?uri=https%3a%2f%2fwww.mojedatovaschranka.cz%2fportal%2fISDS%2f&amp;status=NCOO" target="_blank" href="https://www.mojedatovaschranka.cz/as/login?uri=https%3a%2f%2fwww.mojedatovaschranka.cz%2fportal%2fISDS%2f&amp;status=NCOO">Datov&aacute; schr&aacute;nka</a>
 
 <a title="https://cert.czechpoint.cz/as/login?uri=https%3a%2f%2fcert.czechpoint.cz%2fczechpoint%2fprivate%2fvkladatel%2fsablony&amp;status=NCOO" target="_blank" href="https://cert.czechpoint.cz/as/login?uri=https%3a%2f%2fcert.czechpoint.cz%2fczechpoint%2fprivate%2fvkladatel%2fsablony&amp;status=NCOO">Czech point</a>
