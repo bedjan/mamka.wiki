@@ -1,7 +1,7 @@
 <h5>Advokacie</h5>
 
 
-<a href="http://www.cak.cz/" target="_blank" ">Advokátní komora</a>
+<a href="http://www.cak.cz/" target="_blank">Advokátní komora</a>
 
 <a href="http://www.cak.cz/scripts/detail.php?id=3451" target="_blank">Advokátní komora - konverze</a>
 
