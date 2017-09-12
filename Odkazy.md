@@ -1,3 +1,35 @@
+<h4>Menu</h4>
+
+https://github.com/bedjan/mamka/wiki/Odkazy#advokacie
+https://github.com/bedjan/mamka/wiki/Odkazy#seznamcz-seznamcz-email
+https://github.com/bedjan/mamka/wiki/Odkazy#datovka---program---n%C3%A1vody-
+https://github.com/bedjan/mamka/wiki/Odkazy#seznamcz--n%C3%A1vody-
+https://github.com/bedjan/mamka/wiki/Odkazy#google
+https://github.com/bedjan/mamka/wiki/Odkazy#datovka
+https://github.com/bedjan/mamka/wiki/Odkazy#weby-ak-judr-zdenka-bedn%C3%A1%C5%99ov%C3%A1
+https://github.com/bedjan/mamka/wiki/Odkazy#po%C5%A1ta
+https://github.com/bedjan/mamka/wiki/Odkazy#diktov%C3%A1n%C3%AD
+https://github.com/bedjan/mamka/wiki/Odkazy#poji%C5%A1%C5%A5ovny
+https://github.com/bedjan/mamka/wiki/Odkazy#odst%C3%A1vky-%C4%8Cez
+https://github.com/bedjan/mamka/wiki/Odkazy#babi%C4%8Dka
+https://github.com/bedjan/mamka/wiki/Odkazy#lexmark--tisk%C3%A1rna
+https://github.com/bedjan/mamka/wiki/Odkazy#evidenc%C3%AD-ve%C5%99ejn%C3%A9-spr%C3%A1vy
+https://github.com/bedjan/mamka/wiki/Odkazy#soudy-a-zastupitelstv%C3%AD
+https://github.com/bedjan/mamka/wiki/Odkazy#z%C3%A1kony
+https://github.com/bedjan/mamka/wiki/Odkazy#tv-online
+https://github.com/bedjan/mamka/wiki/Odkazy#zpr%C3%A1vy
+https://github.com/bedjan/mamka/wiki/Odkazy#soudy-%C4%8Cesk%C3%A9-republiky
+https://github.com/bedjan/mamka/wiki/Odkazy#ve%C5%99ejn%C3%A9-informa%C4%8Dn%C3%AD-port%C3%A1ly
+https://github.com/bedjan/mamka/wiki/Odkazy#datov%C3%A9-schr%C3%A1nky
+https://github.com/bedjan/mamka/wiki/Odkazy#ostatn%C3%AD
+https://github.com/bedjan/mamka/wiki/Odkazy#youtube
+https://github.com/bedjan/mamka/wiki/Odkazy#lavy
+https://github.com/bedjan/mamka/wiki/Odkazy#ostatn%C3%AD-1
+https://github.com/bedjan/mamka/wiki/Odkazy#chrome
+https://github.com/bedjan/mamka/wiki/Odkazy#ostatn%C3%AD-2
+https://github.com/bedjan/mamka/wiki/Odkazy#konica-minolta-bizhub-130f
+
+
 <h5>Advokacie</h5>
 
 
