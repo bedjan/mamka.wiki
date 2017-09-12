@@ -61,7 +61,7 @@
 
 <h5>Advokacie</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 
 <a href="http://www.cak.cz/" target="_blank">Advokátní komora</a>
@@ -78,7 +78,7 @@
 
 <h5>Seznam.cz, seznam.cz email</h5>
 
- <a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+ <a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 
 
@@ -92,7 +92,7 @@
 
 <h5>Datovka - program  ( návody )</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a href="https://gitlab.labs.nic.cz/datovka/datovka/wikis/manual" target="_blank" >Datovka - program - návod</a>
 
@@ -100,7 +100,7 @@
 
 <h5>Seznam.cz ( návody )</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="https://napoveda.seznam.cz/cz/login/prihlaseni-seznam-ucet/" target="_blank" href="https://napoveda.seznam.cz/cz/login/prihlaseni-seznam-ucet/">N&aacute;vod jak na email seznam.cz</a>
 
@@ -110,7 +110,7 @@
 
 <h5>Google:</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="https://www.google.com/intl/cs_cz/insidesearch/tipstricks/all.html" target="_blank" href="https://www.google.com/intl/cs_cz/insidesearch/tipstricks/all.html">Jak hledat na google n&aacute;vody</a>
 
@@ -118,7 +118,7 @@
 
 <h5>Datovka:</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 
 <a href="https://seznam.gov.cz/ovm/welcome.do" target="_blank">Datovka -
@@ -138,7 +138,7 @@
 
 <h5>Weby Ak JUDr. Zdenka Bednářová</h5>
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a href="http://bednarova.rk.sweb.cz/" target="_blank">Web1 Ak JUDr. Zdenka Bednářová</a>
 
@@ -148,38 +148,38 @@
 
 <h5>Pošta:</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a href="https://www.postaonline.cz/detail-pobocky/-/pobocky/detail/51601" target="_blank">Pošta Rychnov nad Kněžnou</a>
 
 <h5>Diktování:</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a href="http://www.nishkam.cz/tools/hlas/" target="_blank">Diktování přes mikrofon</a>
 
 <h5>Pojišťovny:</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a href="https://www.allianz.cz/pro-klienty/stav-udalosti/index$19502-view.html" target="_blank">Allianz - Stav události</a>
 
 <h5>Odstávky ČEZ:</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a href="http://www.cezdistribuce.cz/cs/pro-zakazniky/odstavky.html" target="_blank">Allianz - Stav události</a>
 
 
 <h5>Babička:</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a  href="https://www.innogy24.cz/prihlaseni/index" target="_blank">Innogy – přihlášení domácnosti pro uživatele "neffe706" - pošta chodí na &ndash; neffe706 &lt;at&gt; seznam.cz (PejsekCislo+)</a>
 
 <h5>Lexmark tiskárna:</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="http://10.0.0.140/" target="_blank" href="http://10.0.0.140/">Lexmark nastaveni online</a>
 
@@ -190,13 +190,13 @@
 
 <h5>Evidenc&iacute; veřejn&eacute; spr&aacute;vy</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="http://wwwinfo.mfcr.cz/ares/ares_es.html.cz" target="_blank" href="http://wwwinfo.mfcr.cz/ares/ares_es.html.cz">Ares</a>
 
 <h5>Soudy a zastupitelstv&iacute;</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="http://portal.justice.cz/Justice2/Uvod/Uvod.aspx" target="_blank" href="http://portal.justice.cz/Justice2/Uvod/Uvod.aspx">Justice.cz</a>
 
@@ -235,7 +235,7 @@ Kr&aacute;lov&eacute;</a>
 
 <h5>Z&aacute;kony</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="https://www.zakonyprolidi.cz/" target="_blank" href="https://www.zakonyprolidi.cz/">Z&aacute;kony pro lidi</a>
 
@@ -255,7 +255,7 @@ Kr&aacute;lov&eacute;</a>
 
 <h5>TV online</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="http://www.tvprogram.cz/index.php?P_id_kategorie=56456&amp;P_soubor=televize%2Findex.php%3F%26zobrazeni%3D%26typprg_pouze%3D%26casod%3D-1%26typzanr%3D" target="_blank" href="http://www.tvprogram.cz/index.php?P_id_kategorie=56456&amp;P_soubor=televize%2Findex.php%3F%26zobrazeni%3D%26typprg_pouze%3D%26casod%3D-1%26typzanr%3D">TV program</a>
 
@@ -277,7 +277,7 @@ Kr&aacute;lov&eacute;</a>
 
 <h5>Zpr&aacute;vy</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="http://www.ceskatelevize.cz/ct24/ct24" target="_blank" href="http://www.ceskatelevize.cz/ct24/ct24"> ČT24</a>
 
@@ -302,7 +302,7 @@ Kr&aacute;lov&eacute;</a>
 
 <h5>Soudy Česk&eacute; republiky</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="http://www.justice.cz" target="_blank" href="http://www.justice.cz">Ofici&aacute;ln&iacute; server česk&eacute;ho soudnictv&iacute;</a>
 
@@ -316,7 +316,7 @@ Kr&aacute;lov&eacute;</a>
 
 <h5>Veřejn&eacute; informačn&iacute; port&aacute;ly</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="http://portal.justice.cz/justice2/uvod/uvod.aspx" target="_blank" href="http://portal.justice.cz/justice2/uvod/uvod.aspx">Obchodn&iacute; rejstř&iacute;k ČR</a>
 
@@ -344,7 +344,7 @@ Kr&aacute;lov&eacute;</a>
 
 <h5>Datov&eacute; schr&aacute;nky</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="https://seznam.gov.cz/ovm/welcome.do?ref=obcan" target="_blank" href="https://seznam.gov.cz/ovm/welcome.do?ref=obcan">Seznam datov&yacute;ch schr&aacute;nek</a>
 
@@ -352,7 +352,7 @@ Kr&aacute;lov&eacute;</a>
 
 <h5>Port&aacute;l veřejn&eacute; spr&aacute;vy</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="http://portal.gov.cz/portal/mapa.html" target="_blank" href="http://portal.gov.cz/portal/mapa.html">Mapa str&aacute;nek</a>
 
@@ -364,7 +364,7 @@ Kr&aacute;lov&eacute;</a>
 
 <h5>Ostatn&iacute;</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="http://nalus.usoud.cz/" target="_blank" href="http://nalus.usoud.cz/">&Uacute;stavn&iacute; soud</a>
 
@@ -392,7 +392,7 @@ Kr&aacute;lov&eacute;</a>
 
 <h5>Youtube</font></h5>
 
- <a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+ <a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="https://www.youtube.com/?hl=cs&amp;gl=CZ" target="_blank" href="https://www.youtube.com/?hl=cs&amp;gl=CZ">Youtube</a>
 
@@ -413,7 +413,7 @@ Kr&aacute;lov&eacute;</a>
 
 <h5>Lavy</font></h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="https://go.myownconference.com/zafira" target="_blank" href="https://go.myownconference.com/zafira">Zafira přihl&aacute;&scaron;en&iacute;</a>
 
@@ -425,7 +425,7 @@ Kr&aacute;lov&eacute;</a>
 
 <h5>Ostatn&iacute;</font></h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a title="https://support.office.com/cs-cz/article/Porovn%C3%A1n%C3%AD-dokument%C5%AF-rozd%C3%ADl%C5%AF-pomoc%C3%AD-mo%C5%BEnosti-pr%C3%A1vn%C3%AD-porovn%C3%A1n%C3%AD-dbfc7351-4022-43a2-a0c4-54d1898702a0" target="_blank" href="https://support.office.com/cs-cz/article/Porovn%C3%A1n%C3%AD-dokument%C5%AF-rozd%C3%ADl%C5%AF-pomoc%C3%AD-mo%C5%BEnosti-pr%C3%A1vn%C3%AD-porovn%C3%A1n%C3%AD-dbfc7351-4022-43a2-a0c4-54d1898702a0">Word porovn&aacute;n&iacute; dokumentů</a>
 
@@ -453,13 +453,13 @@ Kr&aacute;lov&eacute;</a>
 
 <h5>Chrome:</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a href="chrome://flags/#show-saved-copy" target="_blank">Chrome nastavení</a>
 
 <h5>Ostatní</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a href="http://obase.cz/kdyz-musite-do-vezeni/__mukl-servis/" target="_blank">Pro vězně</a>
 
@@ -473,6 +473,6 @@ Kr&aacute;lov&eacute;</a>
 
 <h5>Konica minolta bizhub 130f</h5> 
 
-<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >Nahoru</a>
+<a href="https://github.com/bedjan/mamka/wiki/Odkazy#top" >-Nahoru-</a>
 
 <a href="https://www.konicaminolta.cz/cs/hlavni-stranka/podpora/ovladace-a-soubory-ke-stazeni.html" target="_blank">Konica minolta bizhub 130f</a>
