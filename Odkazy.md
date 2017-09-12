@@ -4,6 +4,8 @@
 
 <a title="https://login.szn.cz/bad-credentials?username=%40seznam.cz" target="_blank" href="https://login.szn.cz/bad-credentials?username=%40seznam.cz">Seznam.cz přihl&aacute;&scaron;en&iacute; do emailu</a>
 
+<a href="https://www.csas.cz/banka/nav/podnikatele-firmy-a-instituce/mesta-a-obce/servis-24-internetbanking/jak-zadat-souhlas-pro-platby-sipo-d00015933" target="_blank" >Česká spořitelna - Servis 24</a>
+
 <b>Seznam.cz ( n&aacute;vody )</b>
 
 <a title="https://napoveda.seznam.cz/cz/login/prihlaseni-seznam-ucet/" target="_blank" href="https://napoveda.seznam.cz/cz/login/prihlaseni-seznam-ucet/">N&aacute;vod jak na email seznam.cz</a>
