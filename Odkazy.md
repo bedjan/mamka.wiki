@@ -1,6 +1,6 @@
 <b>Seznam.cz, seznam.cz email</b>
 
-[Seznam_cz](https://www.seznam.cz){:target="_blank"}
+
 
 <a title="https://www.seznam.cz/" target="_blank" href="https://www.seznam.cz/">Seznam.cz</a>
 
@@ -37,6 +37,10 @@
 <a title="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/manual" target="_blank" href="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/manual">Manu&aacute;l datovka</a>
 
 <a title="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help" target="_blank" href="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help">FAQ datovka</a>
+
+<strong>Pojišťovny:</strong>
+
+<a href="https://www.allianz.cz/pro-klienty/stav-udalosti/index$19502-view.html" target="_blank">Allianz - Stav události</a>
 
 <strong>Babička:</strong>
 
