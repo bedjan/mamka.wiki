@@ -18,13 +18,13 @@
 
 <a title="https://www.youtube.com/watch?v=-_eku9c9vvI" target="_blank" yt2p-link="" href="https://www.youtube.com/watch?v=-_eku9c9vvI">Jak pracovat s email seznam.cz &ndash; videon&aacute;vod</a>
 
-<strong>Google:</strong>
+<h5>Google:</h5>
 
 <a title="https://www.google.com/intl/cs_cz/insidesearch/tipstricks/all.html" target="_blank" href="https://www.google.com/intl/cs_cz/insidesearch/tipstricks/all.html">Jak hledat na google n&aacute;vody</a>
 
 <a title="http://www.romanhynek.cz/ruzne/ostatni/misc_google.htm" target="_blank" href="http://www.romanhynek.cz/ruzne/ostatni/misc_google.htm">Google pokročil&eacute; hled&aacute;n&iacute;</a>
 
-<strong>Datovka:</strong>
+<h5>Datovka:</h5>
 
 
 <a href="https://seznam.gov.cz/ovm/welcome.do" target="_blank">Datovka -
@@ -42,15 +42,20 @@
 
 <a title="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help" target="_blank" href="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help">FAQ datovka</a>
 
-<strong>Pojišťovny:</strong>
+<h5>Pojišťovny:</h5>
 
 <a href="https://www.allianz.cz/pro-klienty/stav-udalosti/index$19502-view.html" target="_blank">Allianz - Stav události</a>
 
-<strong>Babička:</strong>
+<h5>Odstávky ČEZ:</h5>
+
+<a href="http://www.cezdistribuce.cz/cs/pro-zakazniky/odstavky.html" target="_blank">Allianz - Stav události</a>
+
+
+<h5>Babička:</h5>
 
 <a  href="https://www.innogy24.cz/prihlaseni/index" target="_blank">Innogy – přihlášení domácnosti pro uživatele "neffe706" - pošta chodí na &ndash; neffe706 &lt;at&gt; seznam.cz (PejsekCislo+)</a>
 
-<strong>Lexmark &ndash; tisk&aacute;rna:</strong>
+<h5>Lexmark &ndash; tisk&aacute;rna:</h5>
 
 <a title="http://10.0.0.140/" target="_blank" href="http://10.0.0.140/">Lexmark nastaveni online</a>
 
