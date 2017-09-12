@@ -46,6 +46,9 @@
 
 <a href="https://www.postaonline.cz/detail-pobocky/-/pobocky/detail/51601" target="_blank">Pošta Rychnov nad Kněžnou</a>
 
+<h5>Diktování:</h5>
+
+<a href="http://www.nishkam.cz/tools/hlas/" target="_blank">Diktování přes mikrofon</a>
 
 <h5>Pojišťovny:</h5>
 
@@ -305,6 +308,10 @@ Kr&aacute;lov&eacute;</a>
 <a title="http://www.ius-wiki.eu/obcanske-pravo/start" target="_blank" href="http://www.ius-wiki.eu/obcanske-pravo/start">Wiky studentů pr&aacute;vnick&yacute;ch fakult</a>
 
 <a title="http://lte.ctu.cz/pokryti/" target="_blank" href="http://lte.ctu.cz/pokryti/">Mapa pokryt&iacute; O2, T-mobile, Vodafone</a>
+
+<h5>Chrome:</h5>
+
+<a href="chrome://flags/#show-saved-copy" target="_blank">Chrome nastavení</a>
 
 
 
