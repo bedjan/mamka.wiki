@@ -1,6 +1,6 @@
 <b>Seznam.cz, seznam.cz email</b>
 
-[Seznam.cz](https://www.seznam.cz/){:target="_blank"}
+[Seznam.cz](https://www.seznam.cz){:target="_blank"}
 
 <a title="https://www.seznam.cz/" target="_blank" href="https://www.seznam.cz/">Seznam.cz</a>
 
