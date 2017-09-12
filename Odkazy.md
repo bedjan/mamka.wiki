@@ -354,5 +354,6 @@ Kr&aacute;lov&eacute;</a>
 
 
 
+<h5>Konica minolta bizhub 130f</h5>
 
-
+<a href="https://www.konicaminolta.cz/cs/hlavni-stranka/podpora/ovladace-a-soubory-ke-stazeni.html" target="_blank">Konica minolta bizhub 130f</a>
