@@ -20,9 +20,9 @@
 [Tv online](https://github.com/bedjan/mamka/wiki/Odkazy#tv-online)
 [Zprávy](https://github.com/bedjan/mamka/wiki/Odkazy#zpr%C3%A1vy)
 [Soudy České republiky](https://github.com/bedjan/mamka/wiki/Odkazy#soudy-%C4%8Cesk%C3%A9-republiky)
-[](https://github.com/bedjan/mamka/wiki/Odkazy#ve%C5%99ejn%C3%A9-informa%C4%8Dn%C3%AD-port%C3%A1ly)
-[](https://github.com/bedjan/mamka/wiki/Odkazy#datov%C3%A9-schr%C3%A1nky)
-[](https://github.com/bedjan/mamka/wiki/Odkazy#ostatn%C3%AD)
+[Portál veřejné správy](https://github.com/bedjan/mamka/wiki/Odkazy#ve%C5%99ejn%C3%A9-informa%C4%8Dn%C3%AD-port%C3%A1ly)
+[Datové schránky](https://github.com/bedjan/mamka/wiki/Odkazy#datov%C3%A9-schr%C3%A1nky)
+[Ostatní 2](https://github.com/bedjan/mamka/wiki/Odkazy#ostatn%C3%AD)
 [Youtube](https://github.com/bedjan/mamka/wiki/Odkazy#youtube)
 [Lavy](https://github.com/bedjan/mamka/wiki/Odkazy#lavy)
 [Ostatní](https://github.com/bedjan/mamka/wiki/Odkazy#ostatn%C3%AD-1)
@@ -31,7 +31,7 @@
 [Konica-minolta-bizhub-130f](https://github.com/bedjan/mamka/wiki/Odkazy#konica-minolta-bizhub-130f)
 
 
-<h5>Advokacie</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Advokacie</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 
 <a href="http://www.cak.cz/" target="_blank">Advokátní komora</a>
@@ -46,7 +46,7 @@
 
 
 
-<h5>Seznam.cz, seznam.cz email</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Seznam.cz, seznam.cz email</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 
 
@@ -58,13 +58,13 @@
 
 <a href="https://www.csas.cz/banka/nav/podnikatele-firmy-a-instituce/mesta-a-obce/servis-24-internetbanking/jak-zadat-souhlas-pro-platby-sipo-d00015933" target="_blank" >Česká spořitelna - Servis 24 - návod</a>
 
-<h5>Datovka - program  ( návody )</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Datovka - program  ( návody )</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a href="https://gitlab.labs.nic.cz/datovka/datovka/wikis/manual" target="_blank" >Datovka - program - návod</a>
 
 <a href="https://www.czechpoint.cz/uschovna/index.php?page=pridat_soubor" target="_blank" >Konverze online - bez přihlašování</a>
 
-<h5>Seznam.cz ( návody )</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Seznam.cz ( návody )</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="https://napoveda.seznam.cz/cz/login/prihlaseni-seznam-ucet/" target="_blank" href="https://napoveda.seznam.cz/cz/login/prihlaseni-seznam-ucet/">N&aacute;vod jak na email seznam.cz</a>
 
@@ -72,13 +72,13 @@
 
 <a title="https://www.youtube.com/watch?v=-_eku9c9vvI" target="_blank" yt2p-link="" href="https://www.youtube.com/watch?v=-_eku9c9vvI">Jak pracovat s email seznam.cz &ndash; videon&aacute;vod</a>
 
-<h5>Google:</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Google:</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="https://www.google.com/intl/cs_cz/insidesearch/tipstricks/all.html" target="_blank" href="https://www.google.com/intl/cs_cz/insidesearch/tipstricks/all.html">Jak hledat na google n&aacute;vody</a>
 
 <a title="http://www.romanhynek.cz/ruzne/ostatni/misc_google.htm" target="_blank" href="http://www.romanhynek.cz/ruzne/ostatni/misc_google.htm">Google pokročil&eacute; hled&aacute;n&iacute;</a>
 
-<h5>Datovka:</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Datovka:</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 
 <a href="https://seznam.gov.cz/ovm/welcome.do" target="_blank">Datovka -
@@ -96,7 +96,7 @@
 
 <a title="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help" target="_blank" href="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help">FAQ datovka</a>
 
-<h5>Weby Ak JUDr. Zdenka Bednářová</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Weby Ak JUDr. Zdenka Bednářová</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a href="http://bednarova.rk.sweb.cz/" target="_blank">Web1 Ak JUDr. Zdenka Bednářová</a>
 
@@ -104,28 +104,28 @@
 
 
 
-<h5>Pošta:</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Pošta:</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a href="https://www.postaonline.cz/detail-pobocky/-/pobocky/detail/51601" target="_blank">Pošta Rychnov nad Kněžnou</a>
 
-<h5>Diktování:</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Diktování:</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a href="http://www.nishkam.cz/tools/hlas/" target="_blank">Diktování přes mikrofon</a>
 
-<h5>Pojišťovny:</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Pojišťovny:</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a href="https://www.allianz.cz/pro-klienty/stav-udalosti/index$19502-view.html" target="_blank">Allianz - Stav události</a>
 
-<h5>Odstávky ČEZ:</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Odstávky ČEZ:</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a href="http://www.cezdistribuce.cz/cs/pro-zakazniky/odstavky.html" target="_blank">Allianz - Stav události</a>
 
 
-<h5>Babička:</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Babička:</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a  href="https://www.innogy24.cz/prihlaseni/index" target="_blank">Innogy – přihlášení domácnosti pro uživatele "neffe706" - pošta chodí na &ndash; neffe706 &lt;at&gt; seznam.cz (PejsekCislo+)</a>
 
-<h5>Lexmark tiskárna:</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Lexmark tiskárna:</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="http://10.0.0.140/" target="_blank" href="http://10.0.0.140/">Lexmark nastaveni online</a>
 
@@ -134,11 +134,11 @@
 <a title="http://publications.lexmark.com/publications/lexmark_hardware/CX31x/UG/pdf/Lexmark_CX31x_UsersGuide_cs.pdf" target="_blank" href="http://publications.lexmark.com/publications/lexmark_hardware/CX31x/UG/pdf/Lexmark_CX31x_UsersGuide_cs.pdf">Lexmark CX310dn &ndash; n&aacute;vod</a>
 
 
-<h5>Evidenc&iacute; veřejn&eacute; spr&aacute;vy</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Evidenc&iacute; veřejn&eacute; spr&aacute;vy</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="http://wwwinfo.mfcr.cz/ares/ares_es.html.cz" target="_blank" href="http://wwwinfo.mfcr.cz/ares/ares_es.html.cz">Ares</a>
 
-<h5>Soudy a zastupitelstv&iacute;</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Soudy a zastupitelstv&iacute;</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="http://portal.justice.cz/Justice2/Uvod/Uvod.aspx" target="_blank" href="http://portal.justice.cz/Justice2/Uvod/Uvod.aspx">Justice.cz</a>
 
@@ -175,7 +175,7 @@ Kr&aacute;lov&eacute;</a>
 
 <a title="http://portal.justice.cz/justice2/soud/soud.aspx?j=57&amp;o=47&amp;k=620" target="_blank" href="http://portal.justice.cz/justice2/soud/soud.aspx?j=57&amp;o=47&amp;k=620">Okresn&iacute; st&aacute;tn&iacute; zastupitelstv&iacute; v Hradci Kr&aacute;lov&eacute;</a>
 
-<h5>Z&aacute;kony</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Z&aacute;kony</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="https://www.zakonyprolidi.cz/" target="_blank" href="https://www.zakonyprolidi.cz/">Z&aacute;kony pro lidi</a>
 
@@ -193,7 +193,7 @@ Kr&aacute;lov&eacute;</a>
 
 <a title="http://zakony.centrum.cz/" target="_blank" href="http://zakony.centrum.cz/">Centrum.cz</a>
 
-<h5>TV online</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>TV online</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="http://www.tvprogram.cz/index.php?P_id_kategorie=56456&amp;P_soubor=televize%2Findex.php%3F%26zobrazeni%3D%26typprg_pouze%3D%26casod%3D-1%26typzanr%3D" target="_blank" href="http://www.tvprogram.cz/index.php?P_id_kategorie=56456&amp;P_soubor=televize%2Findex.php%3F%26zobrazeni%3D%26typprg_pouze%3D%26casod%3D-1%26typzanr%3D">TV program</a>
 
@@ -213,7 +213,7 @@ Kr&aacute;lov&eacute;</a>
 
 <a title="http://slagrtv.cz/zive" target="_blank" href="http://slagrtv.cz/zive">&Scaron;l&aacute;gr TV živě</a>
 
-<h5>Zpr&aacute;vy</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Zpr&aacute;vy</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="http://www.ceskatelevize.cz/ct24/ct24" target="_blank" href="http://www.ceskatelevize.cz/ct24/ct24"> ČT24</a>
 
@@ -236,7 +236,7 @@ Kr&aacute;lov&eacute;</a>
 <a title="http://www.reflex.cz/zpravy" target="_blank" href="http://www.reflex.cz/zpravy">Reflex</a>
 
 
-<h5>Soudy Česk&eacute; republiky</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Soudy Česk&eacute; republiky</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="http://www.justice.cz" target="_blank" href="http://www.justice.cz">Ofici&aacute;ln&iacute; server česk&eacute;ho soudnictv&iacute;</a>
 
@@ -248,7 +248,7 @@ Kr&aacute;lov&eacute;</a>
 
 <a title="http://www.usoud.cz/" target="_blank" href="http://www.usoud.cz/">&Uacute;stavn&iacute; soud ČR</a>
 
-<h5>Veřejn&eacute; informačn&iacute; port&aacute;ly</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Veřejn&eacute; informačn&iacute; port&aacute;ly</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="http://portal.justice.cz/justice2/uvod/uvod.aspx" target="_blank" href="http://portal.justice.cz/justice2/uvod/uvod.aspx">Obchodn&iacute; rejstř&iacute;k ČR</a>
 
@@ -274,13 +274,13 @@ Kr&aacute;lov&eacute;</a>
 
 <a title="https://isir.justice.cz/isir/common/index.do" target="_blank" href="https://isir.justice.cz/isir/common/index.do">Insolvenčn&iacute; rejstř&iacute;k</a>
 
-<h5>Datov&eacute; schr&aacute;nky</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Datov&eacute; schr&aacute;nky</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="https://seznam.gov.cz/ovm/welcome.do?ref=obcan" target="_blank" href="https://seznam.gov.cz/ovm/welcome.do?ref=obcan">Seznam datov&yacute;ch schr&aacute;nek</a>
 
 <a title="http://www.cak.cz/scripts/detail.php?id=7453" target="_blank" href="http://www.cak.cz/scripts/detail.php?id=7453">Datov&eacute; schr&aacute;nky a advok&aacute;ti &amp;#8211; jak na to</a>
 
-<h5>Port&aacute;l veřejn&eacute; spr&aacute;vy</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Port&aacute;l veřejn&eacute; spr&aacute;vy</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="http://portal.gov.cz/portal/mapa.html" target="_blank" href="http://portal.gov.cz/portal/mapa.html">Mapa str&aacute;nek</a>
 
@@ -290,7 +290,7 @@ Kr&aacute;lov&eacute;</a>
 
 <a title="https://seznam.gov.cz/ovm/welcome.do?ref=obcan" target="_blank" href="https://seznam.gov.cz/ovm/welcome.do?ref=obcan">Seznam datov&yacute;ch schr&aacute;nek</a>
 
-<h5>Ostatn&iacute;</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Ostatn&iacute;</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="http://nalus.usoud.cz/" target="_blank" href="http://nalus.usoud.cz/">&Uacute;stavn&iacute; soud</a>
 
@@ -316,7 +316,7 @@ Kr&aacute;lov&eacute;</a>
 
 <a title="http://eur-lex.europa.eu/" target="_blank" href="http://eur-lex.europa.eu/">Evropsk&eacute; pr&aacute;vo</a>
 
-<h5>Youtube</font></h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Youtube</font></h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="https://www.youtube.com/?hl=cs&amp;gl=CZ" target="_blank" href="https://www.youtube.com/?hl=cs&amp;gl=CZ">Youtube</a>
 
@@ -335,7 +335,7 @@ Kr&aacute;lov&eacute;</a>
 <a title="http://www.ceskatelevize.cz/porady/1148499747-sama-doma/dily/" target="_blank" href="http://www.ceskatelevize.cz/porady/1148499747-sama-doma/dily/">Sama doma</a>
 
 
-<h5>Lavy</font></h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Lavy</font></h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="https://go.myownconference.com/zafira" target="_blank" href="https://go.myownconference.com/zafira">Zafira přihl&aacute;&scaron;en&iacute;</a>
 
@@ -345,7 +345,7 @@ Kr&aacute;lov&eacute;</a>
 
 <a title="http://www.pust.cz/frame.php?load=pyramidy" target="_blank" href="http://www.pust.cz/frame.php?load=pyramidy">Ovlivněn&iacute; vody pomoc&iacute; pyramid</a>
 
-<h5>Ostatn&iacute;</font></h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Ostatn&iacute;</font></h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a title="https://support.office.com/cs-cz/article/Porovn%C3%A1n%C3%AD-dokument%C5%AF-rozd%C3%ADl%C5%AF-pomoc%C3%AD-mo%C5%BEnosti-pr%C3%A1vn%C3%AD-porovn%C3%A1n%C3%AD-dbfc7351-4022-43a2-a0c4-54d1898702a0" target="_blank" href="https://support.office.com/cs-cz/article/Porovn%C3%A1n%C3%AD-dokument%C5%AF-rozd%C3%ADl%C5%AF-pomoc%C3%AD-mo%C5%BEnosti-pr%C3%A1vn%C3%AD-porovn%C3%A1n%C3%AD-dbfc7351-4022-43a2-a0c4-54d1898702a0">Word porovn&aacute;n&iacute; dokumentů</a>
 
@@ -371,11 +371,11 @@ Kr&aacute;lov&eacute;</a>
 
 <a title="http://lte.ctu.cz/pokryti/" target="_blank" href="http://lte.ctu.cz/pokryti/">Mapa pokryt&iacute; O2, T-mobile, Vodafone</a>
 
-<h5>Chrome:</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Chrome:</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a href="chrome://flags/#show-saved-copy" target="_blank">Chrome nastavení</a>
 
-<h5>Ostatní</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Ostatní</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a href="http://obase.cz/kdyz-musite-do-vezeni/__mukl-servis/" target="_blank">Pro vězně</a>
 
@@ -387,6 +387,6 @@ Kr&aacute;lov&eacute;</a>
 
 
 
-<h5>Konica minolta bizhub 130f</h5> [--Nahoru--](https://github.com/bedjan/mamka/wiki/Odkazy#)
+<h5>Konica minolta bizhub 130f</h5> [Nahoru](https://github.com/bedjan/mamka/wiki/Odkazy#)
 
 <a href="https://www.konicaminolta.cz/cs/hlavni-stranka/podpora/ovladace-a-soubory-ke-stazeni.html" target="_blank">Konica minolta bizhub 130f</a>
