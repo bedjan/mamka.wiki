@@ -1,5 +1,7 @@
 <b>Seznam.cz, seznam.cz email</b>
 
+[Seznam.cz](https://www.seznam.cz/){:target="_blank"}
+
 <a title="https://www.seznam.cz/" target="_blank" href="https://www.seznam.cz/">Seznam.cz</a>
 
 <a title="https://login.szn.cz/bad-credentials?username=%40seznam.cz" target="_blank" href="https://login.szn.cz/bad-credentials?username=%40seznam.cz">Seznam.cz přihl&aacute;&scaron;en&iacute; do emailu</a>
