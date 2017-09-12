@@ -42,6 +42,11 @@
 
 <a title="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help" target="_blank" href="https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help">FAQ datovka</a>
 
+<h5>Pošta:</h5>
+
+<a href="https://www.postaonline.cz/detail-pobocky/-/pobocky/detail/51601" target="_blank">Pošta Rychnov nad Kněžnou</a>
+
+
 <h5>Pojišťovny:</h5>
 
 <a href="https://www.allianz.cz/pro-klienty/stav-udalosti/index$19502-view.html" target="_blank">Allianz - Stav události</a>
