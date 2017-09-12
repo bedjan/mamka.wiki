@@ -2,34 +2,62 @@
 <h3>Menu</h3>
 
 
-[.Advokacie](https://github.com/bedjan/mamka/wiki/Odkazy#advokacie)
-[.Seznam.cz, seznam.cz email](https://github.com/bedjan/mamka/wiki/Odkazy#seznamcz-seznamcz-email)
-[.Datovka - program  ( návody )](https://github.com/bedjan/mamka/wiki/Odkazy#datovka---program---n%C3%A1vody-)
-[.Seznam.cz ( návody )](https://github.com/bedjan/mamka/wiki/Odkazy#seznamcz--n%C3%A1vody-)
-[.Google:](https://github.com/bedjan/mamka/wiki/Odkazy#google)
-[.Datovka:](https://github.com/bedjan/mamka/wiki/Odkazy#datovka)
-[.Pošta:](https://github.com/bedjan/mamka/wiki/Odkazy#weby-ak-judr-zdenka-bedn%C3%A1%C5%99ov%C3%A1)
-[.Odkazy:](https://github.com/bedjan/mamka/wiki/Odkazy#po%C5%A1ta)
-[.Diktování:](https://github.com/bedjan/mamka/wiki/Odkazy#diktov%C3%A1n%C3%AD)
-[.Pojišťovny:](https://github.com/bedjan/mamka/wiki/Odkazy#poji%C5%A1%C5%A5ovny)
-[.Odstávky ČEZ:](https://github.com/bedjan/mamka/wiki/Odkazy#odst%C3%A1vky-%C4%8Cez)
-[.Babička:](https://github.com/bedjan/mamka/wiki/Odkazy#babi%C4%8Dka)
-[.Lexmark tiskárna:](https://github.com/bedjan/mamka/wiki/Odkazy#lexmark--tisk%C3%A1rna)
-[.Evidence veřejné správy](https://github.com/bedjan/mamka/wiki/Odkazy#evidenc%C3%AD-ve%C5%99ejn%C3%A9-spr%C3%A1vy)
-[.Soudy České republiky](https://github.com/bedjan/mamka/wiki/Odkazy#soudy-a-zastupitelstv%C3%AD)
-[.Zákony](https://github.com/bedjan/mamka/wiki/Odkazy#z%C3%A1kony)
-[.Tv online](https://github.com/bedjan/mamka/wiki/Odkazy#tv-online)
-[.Zprávy](https://github.com/bedjan/mamka/wiki/Odkazy#zpr%C3%A1vy)
-[.Soudy České republiky](https://github.com/bedjan/mamka/wiki/Odkazy#soudy-%C4%8Cesk%C3%A9-republiky)
-[.Portál veřejné správy](https://github.com/bedjan/mamka/wiki/Odkazy#ve%C5%99ejn%C3%A9-informa%C4%8Dn%C3%AD-port%C3%A1ly)
-[.Datové schránky](https://github.com/bedjan/mamka/wiki/Odkazy#datov%C3%A9-schr%C3%A1nky)
-[.Ostatní 2](https://github.com/bedjan/mamka/wiki/Odkazy#ostatn%C3%AD)
-[.Youtube](https://github.com/bedjan/mamka/wiki/Odkazy#youtube)
-[.Lavy](https://github.com/bedjan/mamka/wiki/Odkazy#lavy)
-[.Ostatní](https://github.com/bedjan/mamka/wiki/Odkazy#ostatn%C3%AD-1)
-[.Chrome](https://github.com/bedjan/mamka/wiki/Odkazy#chrome)
-[.Ostatní](https://github.com/bedjan/mamka/wiki/Odkazy#ostatn%C3%AD-2)
-[.Konica-minolta-bizhub-130f](https://github.com/bedjan/mamka/wiki/Odkazy#konica-minolta-bizhub-130f)
+[Advokacie](https://github.com/bedjan/mamka/wiki/Odkazy#advokacie)
+
+[Seznam.cz, seznam.cz email](https://github.com/bedjan/mamka/wiki/Odkazy#seznamcz-seznamcz-email)
+
+[Datovka - program  ( návody )](https://github.com/bedjan/mamka/wiki/Odkazy#datovka---program---n%C3%A1vody-)
+
+[Seznam.cz ( návody )](https://github.com/bedjan/mamka/wiki/Odkazy#seznamcz--n%C3%A1vody-)
+
+[Google:](https://github.com/bedjan/mamka/wiki/Odkazy#google)
+
+[Datovka:](https://github.com/bedjan/mamka/wiki/Odkazy#datovka)
+
+[Pošta:](https://github.com/bedjan/mamka/wiki/Odkazy#weby-ak-judr-zdenka-bedn%C3%A1%C5%99ov%C3%A1)
+
+[Odkazy:](https://github.com/bedjan/mamka/wiki/Odkazy#po%C5%A1ta)
+
+[Diktování:](https://github.com/bedjan/mamka/wiki/Odkazy#diktov%C3%A1n%C3%AD)
+
+[Pojišťovny:](https://github.com/bedjan/mamka/wiki/Odkazy#poji%C5%A1%C5%A5ovny)
+
+[Odstávky ČEZ:](https://github.com/bedjan/mamka/wiki/Odkazy#odst%C3%A1vky-%C4%8Cez)
+
+[Babička:](https://github.com/bedjan/mamka/wiki/Odkazy#babi%C4%8Dka)
+
+[Lexmark tiskárna:](https://github.com/bedjan/mamka/wiki/Odkazy#lexmark--tisk%C3%A1rna)
+
+[Evidence veřejné správy](https://github.com/bedjan/mamka/wiki/Odkazy#evidenc%C3%AD-ve%C5%99ejn%C3%A9-spr%C3%A1vy)
+
+[Soudy České republiky](https://github.com/bedjan/mamka/wiki/Odkazy#soudy-a-zastupitelstv%C3%AD)
+
+[Zákony](https://github.com/bedjan/mamka/wiki/Odkazy#z%C3%A1kony)
+
+[Tv online](https://github.com/bedjan/mamka/wiki/Odkazy#tv-online)
+
+[Zprávy](https://github.com/bedjan/mamka/wiki/Odkazy#zpr%C3%A1vy)
+
+[Soudy České republiky](https://github.com/bedjan/mamka/wiki/Odkazy#soudy-%C4%8Cesk%C3%A9-republiky)
+
+[Portál veřejné správy](https://github.com/bedjan/mamka/wiki/Odkazy#ve%C5%99ejn%C3%A9-informa%C4%8Dn%C3%AD-port%C3%A1ly)
+
+[Datové schránky](https://github.com/bedjan/mamka/wiki/Odkazy#datov%C3%A9-schr%C3%A1nky)
+
+[Ostatní 2](https://github.com/bedjan/mamka/wiki/Odkazy#ostatn%C3%AD)
+
+[Youtube](https://github.com/bedjan/mamka/wiki/Odkazy#youtube)
+
+[Lavy](https://github.com/bedjan/mamka/wiki/Odkazy#lavy)
+
+[Ostatní](https://github.com/bedjan/mamka/wiki/Odkazy#ostatn%C3%AD-1)
+
+[Chrome](https://github.com/bedjan/mamka/wiki/Odkazy#chrome)
+
+[Ostatní](https://github.com/bedjan/mamka/wiki/Odkazy#ostatn%C3%AD-2)
+
+[Konica-minolta-bizhub-130f](https://github.com/bedjan/mamka/wiki/Odkazy#konica-minolta-bizhub-130f)
+
 
 
 <h5>Advokacie</h5> 
