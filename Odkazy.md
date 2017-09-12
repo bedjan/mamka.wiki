@@ -1,7 +1,7 @@
 <a href="#top"></a>
 <h3>Menu</h3>
 
-<p>
+
 [  *Advokacie](https://github.com/bedjan/mamka/wiki/Odkazy#advokacie)
 [  *Seznam.cz, seznam.cz email](https://github.com/bedjan/mamka/wiki/Odkazy#seznamcz-seznamcz-email)
 [  *Datovka - program  ( návody )](https://github.com/bedjan/mamka/wiki/Odkazy#datovka---program---n%C3%A1vody-)
@@ -30,7 +30,7 @@
 [  *Chrome](https://github.com/bedjan/mamka/wiki/Odkazy#chrome)
 [  *Ostatní](https://github.com/bedjan/mamka/wiki/Odkazy#ostatn%C3%AD-2)
 [  *Konica-minolta-bizhub-130f](https://github.com/bedjan/mamka/wiki/Odkazy#konica-minolta-bizhub-130f)
-</p>
+
 
 
 <h5>Advokacie</h5> 
