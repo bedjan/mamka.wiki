@@ -25,6 +25,10 @@
 
 <a href="https://www.csas.cz/banka/nav/podnikatele-firmy-a-instituce/mesta-a-obce/servis-24-internetbanking/jak-zadat-souhlas-pro-platby-sipo-d00015933" target="_blank" >Česká spořitelna - Servis 24 - návod</a>
 
+<h5>Datovka - program  ( n&aacute;vody )</h5>
+
+<a href="https://gitlab.labs.nic.cz/datovka/datovka/wikis/manual" target="_blank" >Datovka - program - návod</a>
+
 <h5>Seznam.cz ( n&aacute;vody )</h5>
 
 <a title="https://napoveda.seznam.cz/cz/login/prihlaseni-seznam-ucet/" target="_blank" href="https://napoveda.seznam.cz/cz/login/prihlaseni-seznam-ucet/">N&aacute;vod jak na email seznam.cz</a>
