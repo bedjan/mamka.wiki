@@ -29,6 +29,8 @@
 
 <a href="https://gitlab.labs.nic.cz/datovka/datovka/wikis/manual" target="_blank" >Datovka - program - návod</a>
 
+<a href="https://www.czechpoint.cz/uschovna/index.php?page=pridat_soubor" target="_blank" >Konverze online - bez přihlašování</a>
+
 <h5>Seznam.cz ( n&aacute;vody )</h5>
 
 <a title="https://napoveda.seznam.cz/cz/login/prihlaseni-seznam-ucet/" target="_blank" href="https://napoveda.seznam.cz/cz/login/prihlaseni-seznam-ucet/">N&aacute;vod jak na email seznam.cz</a>
