@@ -2,6 +2,8 @@
 
 [Advokátka](http://advokatka.jdem.cz)
 
+[Poznámky](https://app.simplenote.com/signin)
+
 ##### Advokacie 
 
 [Advokátní komora](http://www.cak.cz/)
