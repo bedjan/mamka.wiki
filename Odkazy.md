@@ -161,7 +161,7 @@
 
 ##### TV online 
 
-[TV program](http://www.tvprogram.cz/index.php?P_id_kategorie=56456&amp;P_soubor=televize%2Findex.php%3F%26zobrazeni%3D%26typprg_pouze%3D%26casod%3D-1%26typzanr%3D" http://www.tvprogram.cz/index.php?P_id_kategorie=56456&amp;P_soubor=televize%2Findex.php%3F%26zobrazeni%3D%26typprg_pouze%3D%26casod%3D-1%26typzanr%3D)
+[TV program](http://www.tvprogram.cz/index.php?P_id_kategorie=56456&amp;P_soubor=televize%2Findex.php%3F%26zobrazeni%3D%26typprg_pouze%3D%26casod%3D-1%26typzanr%3D)
 
 [ČT pořady online podle data](http://www.ceskatelevize.cz/ivysilani/podle-data-vysilani)
 
@@ -266,7 +266,7 @@
 
 
 
-[Ústavní soud] (http://nalus.usoud.cz/)
+[Ústavní soud](http://nalus.usoud.cz/)
 
 [Nejvy&scaron;&scaron;&iacute; spr&aacute;vn&iacute; soud](http://www.nssoud.cz/main0col.aspx?cls=JudikaturaBasicSearch&amp;pageSource=0)
 
