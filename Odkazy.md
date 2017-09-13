@@ -1,4 +1,6 @@
-#### Odkazy
+#### Odkazy  
+
+[Advokátka](http://advokatka.jdem.cz)
 
 ##### Advokacie 
 
