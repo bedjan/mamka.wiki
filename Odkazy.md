@@ -10,6 +10,8 @@
 
 [Advokátní komora - konverze](http://www.cak.cz/scripts/detail.php?id=3451)
 
+[Konverze online - bez přihlašování](https://www.czechpoint.cz/uschovna/index.php?page=pridat_soubor)
+
 [Advokátní komora - vyhledávání](http://vyhledavac.cak.cz/?loadLastEntries=True)
 
 [Advokátní komora - zápis změny](http://www.cak.cz/scripts/detail.php?id=9013)
@@ -25,7 +27,7 @@
 
 [Česká spořitelna - Servis 24 - přihlášení](https://www.servis24.cz/ebanking-s24/ib/base/usr/aut/login?execution=e2s1")
 
-[Česká spořitelna - Servis 24 - návod](https://www.csas.cz/banka/nav/podnikatele-firmy-a-instituce/mesta-a-obce/servis-24-internetbanking/jak-zadat-souhlas-pro-platby-sipo-d00015933")
+[Česká spořitelna - Servis 24 - návod](http://www.csas.cz/banka/nav/o-nas/jak-na-to-d00014373")
 
 
 ##### Datovka - program  (návody ) 
@@ -83,7 +85,7 @@
 
 ##### Odstávky ČEZ: 
 
-[Allianz - Stav události](http://www.cezdistribuce.cz/cs/pro-zakazniky/odstavky.html)
+[ČEZ odstávky](http://www.cezdistribuce.cz/cs/pro-zakazniky/odstavky.html)
 
 
 ##### Babička: 
