@@ -1,7 +1,4 @@
-[TOC]
-
-#### Odkazy 
-##### Konica minolta bizhub 130f 
+:GenTocGFM 
 
 #### Odkazy  
 
