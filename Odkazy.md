@@ -1,9 +1,5 @@
 [TOC]
 
-# Section 1
-## Sub-section 1
-# Section 10
-
 #### Odkazy  
 
 [Advokátka](http://advokatka.jdem.cz)
