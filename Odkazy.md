@@ -1,8 +1,8 @@
 [TOC]
 
-# Sekce 1
-## odstavce 1
-# Oddíl 2
+# Section 1
+## Sub-section 1
+# Section 2
 
 #### Odkazy  
 
