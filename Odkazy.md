@@ -19,12 +19,34 @@ __OBSAH:__
 [18](#18)
 [19](#19)
 [20](#20)
+[21](#21)
+[22](#22)
+[23](#23)
+[24](#24)
+[25](#25)
+[26](#26)
+[27](#27)
+[28](#28)
+[29](#29)
+[30](#30)
+
+
+<a id="1"></a>
+
+[Zpět k obsahu](#)
+
 
 #### Odkazy  
 
 [Advokátka](http://advokatka.jdem.cz)
 
 [Poznámky](https://app.simplenote.com/signin)
+
+
+<a id="2"></a>
+
+[Zpět k obsahu](#)
+
 
 ##### Advokacie 
 
@@ -40,6 +62,13 @@ __OBSAH:__
 
 [Advokátní komora - užitečné odkazy](http://www.cak.cz/scripts/detail.php?id=13111)
 
+
+<a id="3"></a>
+
+[Zpět k obsahu](#)
+
+
+
 ##### Seznam.cz, seznam.cz email
 
 
@@ -52,11 +81,24 @@ __OBSAH:__
 [Česká spořitelna - Servis 24 - návod](http://www.csas.cz/banka/nav/o-nas/jak-na-to-d00014373")
 
 
+<a id="4"></a>
+
+[Zpět k obsahu](#)
+
+
+
 ##### Datovka - program  (návody ) 
 
 [Datovka - program - návod](https://gitlab.labs.nic.cz/datovka/datovka/wikis/manual)
 
 [Konverze online - bez přihlašování](https://www.czechpoint.cz/uschovna/index.php?page=pridat_soubor)
+
+
+<a id="5"></a>
+
+[Zpět k obsahu](#)
+
+
 
 ##### Seznam.cz (návody ) 
 
@@ -66,11 +108,25 @@ __OBSAH:__
 
 [Jak pracovat s email seznam.cz &ndash; videon&aacute;vod](https://www.youtube.com/watch?v=-_eku9c9vvI)
 
+
+<a id="6"></a>
+
+[Zpět k obsahu](#)
+
+
+
 ##### Google: 
 
 [Jak hledat na google n&aacute;vody](https://www.google.com/intl/cs_cz/insidesearch/tipstricks/all.html)
 
 [Google pokročil&eacute; hled&aacute;n&iacute;](http://www.romanhynek.cz/ruzne/ostatni/misc_google.htm)
+
+
+<a id="7"></a>
+
+[Zpět k obsahu](#)
+
+
 
 ##### Datovka: 
 
@@ -87,32 +143,76 @@ __OBSAH:__
 
 [FAQ datovka](https://gitlab.labs.nic.cz/labs/qdatovka/wikis/help)
 
+
+<a id="8"></a>
+
+[Zpět k obsahu](#)
+
+
+
+
 ##### Weby Ak JUDr. Zdenka Bednářová
 
 [Web1 Ak JUDr. Zdenka Bednářová](http://bednarova.rk.sweb.cz/)
 
 [Web2 Ak JUDr. Zdenka Bednářová](http://bednarovark.euweb.cz/)
 
+
+<a id="9"></a>
+
+[Zpět k obsahu](#)
+
+
+
 ##### Pošta: 
 
 [Pošta Rychnov nad Kněžnou](https://www.postaonline.cz/detail-pobocky/-/pobocky/detail/51601)
+
+<a id="10"></a>
+
+[Zpět k obsahu](#)
+
+
 
 ##### Diktování: 
 
 [Diktování přes mikrofon](http://www.nishkam.cz/tools/hlas/)
 
+
+<a id="11"></a>
+
+[Zpět k obsahu](#)
+
+
+
 ##### Pojišťovny: 
 
 [Allianz - Stav události](https://www.allianz.cz/pro-klienty/stav-udalosti/index$19502-view.html)
+
+<a id="12"></a>
+
+[Zpět k obsahu](#)
+
+
 
 ##### Odstávky ČEZ: 
 
 [ČEZ odstávky](http://www.cezdistribuce.cz/cs/pro-zakazniky/odstavky.html)
 
 
+<a id="13"></a>
+
+[Zpět k obsahu](#)
+
+
 ##### Babička: 
 
 [Innogy – přihlášení domácnosti pro uživatele "neffe706" - pošta chodí na &ndash; neffe706 &lt;at&gt; seznam.cz  -PejsekCislo+ ](https://www.innogy24.cz/prihlaseni/index)
+
+<a id="14"></a>
+
+[Zpět k obsahu](#)
+
 
 ##### Lexmark tiskárna: 
 
@@ -124,11 +224,22 @@ __OBSAH:__
 [Lexmark CX310dn &ndash; n&aacute;vod]( http://publications.lexmark.com/publications/lexmark_hardware/CX31x/UG/pdf/Lexmark_CX31x_UsersGuide_cs.pdf)
 
 
+<a id="15"></a>
+
+[Zpět k obsahu](#)
+
+
 ##### Evidenc&iacute; veřejn&eacute; spr&aacute;vy 
 
 
 
 [Ares](http://wwwinfo.mfcr.cz/ares/ares_es.html.cz)
+
+<a id="16"></a>
+
+[Zpět k obsahu](#)
+
+
 
 ##### Soudy a zastupitelstv&iacute; 
 
@@ -169,6 +280,11 @@ __OBSAH:__
 [Okresn&iacute; st&aacute;tn&iacute; zastupitelstv&iacute; v Hradci Kr&aacute;lov&eacute;](http://portal.justice.cz/justice2/soud/soud.aspx?j=57&amp;o=47&amp;k=620)
 
 
+<a id="17"></a>
+
+[Zpět k obsahu](#)
+
+
 ##### Zákony
 
 [Z&aacute;kony pro lidi](https://www.zakonyprolidi.cz/)
@@ -186,6 +302,12 @@ __OBSAH:__
 [Kurzy.cz](http://zakony.kurzy.cz/)
 
 [Centrum.cz](http://zakony.centrum.cz/)
+
+
+<a id="18"></a>
+
+[Zpět k obsahu](#)
+
 
 ##### TV online 
 
@@ -206,6 +328,11 @@ __OBSAH:__
 [Praha vs. prachy](https://www.stream.cz/porady/praha-vs-prachy)
 
 [&Scaron;l&aacute;gr TV živě](http://slagrtv.cz/zive)
+
+<a id="19"></a>
+
+[Zpět k obsahu](#)
+
 
 ##### Zprávy
 
@@ -229,6 +356,11 @@ __OBSAH:__
 
 [Reflex](http://www.reflex.cz/zpravy)
 
+<a id="20"></a>
+
+[Zpět k obsahu](#)
+
+
 
 ##### Soudy Česk&eacute; republiky 
 
@@ -241,6 +373,11 @@ __OBSAH:__
 [Nejvy&scaron;&scaron;&iacute; spr&aacute;vn&iacute; soud ČR](http://www.nssoud.cz/Uvod/art/1)
 
 [&Uacute;stavn&iacute; soud ČR](http://www.usoud.cz/)
+
+<a id="21"></a>
+
+[Zpět k obsahu](#)
+
 
 ##### Veřejn&eacute; informačn&iacute; port&aacute;ly 
 
@@ -270,6 +407,11 @@ __OBSAH:__
 [Insolvenčn&iacute; rejstř&iacute;k](https://isir.justice.cz/isir/common/index.do)
 
 
+<a id="22"></a>
+
+[Zpět k obsahu](#)
+
+
 ##### Datov&eacute; schr&aacute;nky 
 
 
@@ -277,6 +419,12 @@ __OBSAH:__
 [Seznam datov&yacute;ch schr&aacute;nek](https://seznam.gov.cz/ovm/welcome.do?ref=obcan)
 
 [Datov&eacute; schr&aacute;nky a advok&aacute;ti &amp;#8211; jak na to](http://www.cak.cz/scripts/detail.php?id=7453)
+
+
+<a id="23"></a>
+
+[Zpět k obsahu](#)
+
 
 ##### Port&aacute;l veřejn&eacute; spr&aacute;vy 
 
@@ -289,6 +437,11 @@ __OBSAH:__
 [CzechPOINT](https://portal.gov.cz/portal/obcan/cph/)
 
 [Seznam datov&yacute;ch schr&aacute;nek](https://seznam.gov.cz/ovm/welcome.do?ref=obcan)
+
+<a id="24"></a>
+
+[Zpět k obsahu](#)
+
 
 ##### Ostatní 
 
@@ -318,6 +471,11 @@ __OBSAH:__
 
 [Evropsk&eacute; pr&aacute;vo](http://eur-lex.europa.eu/)
 
+<a id="25"></a>
+
+[Zpět k obsahu](#)
+
+
 ##### Youtube</font>
 
  
@@ -339,6 +497,11 @@ __OBSAH:__
 [Sama doma](http://www.ceskatelevize.cz/porady/1148499747-sama-doma/dily/)
 
 
+<a id="26"></a>
+
+[Zpět k obsahu](#)
+
+
 ##### Lavy
 
 [Zafira přihl&aacute;&scaron;en&iacute;](https://go.myownconference.com/zafira)
@@ -348,6 +511,12 @@ __OBSAH:__
 [Skleněn&eacute; termosky](https://www.thermos-cz.cz/)
 
 [Ovlivněn&iacute; vody pomoc&iacute; pyramid](http://www.pust.cz/frame.php?load=pyramidy)
+
+
+<a id="27"></a>
+
+[Zpět k obsahu](#)
+
 
 ##### Ostatn&iacute;
 
@@ -376,9 +545,19 @@ __OBSAH:__
 
 [Mapa pokryt&iacute; O2, T-mobile, Vodafone]( http://lte.ctu.cz/pokryti/)
 
+<a id="28"></a>
+
+[Zpět k obsahu](#)
+
+
 ##### Chrome: 
 
 [Chrome nastavení](chrome://flags/#show-saved-copy)
+
+<a id="29"></a>
+
+[Zpět k obsahu](#)
+
 
 ##### Ostatní 
 
@@ -390,6 +569,11 @@ __OBSAH:__
 [Knihy](https://www.dropbox.com/sh/u0qo1rty1lwrecz/AABU60xIH0s56Lr1wNyZT4-sa?dl=0)
 
 [Dopravní informace - Rychnov nad kněžnou,..](http://www.dopravniinfodnes.cz/typ-prace-na-silnici/hledat-nehody-rychnov-nad-kneznou/)
+
+<a id="30"></a>
+
+[Zpět k obsahu](#)
+
 
 ##### Konica minolta bizhub 130f 
 
