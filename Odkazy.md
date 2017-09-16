@@ -1,5 +1,8 @@
 [TOC]
 
+#### Odkazy 
+##### Konica minolta bizhub 130f 
+
 #### Odkazy  
 
 [Advokátka](http://advokatka.jdem.cz)
