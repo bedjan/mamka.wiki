@@ -1,4 +1,4 @@
-:GenTocGFM 
+:GenTocRedcarpet
 
 #### Odkazy  
 
