@@ -1,3 +1,5 @@
+[TOC]
+
 #### Odkazy  
 
 [Advokátka](http://advokatka.jdem.cz)
