@@ -35,6 +35,7 @@ __OBSAH:__
 
 [Zpět k obsahu](#)
 
+[akupresura](https://github.com/bedjan/akupresura/blob/master/akupresura_prvni_pomoc.md#prehled)
 
 #### Odkazy  
 
