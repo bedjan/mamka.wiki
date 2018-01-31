@@ -194,6 +194,12 @@ __OBSAH:__
 
 [Zpět k obsahu](#)
 
+##### Mega.co.nz a pdf spojování
+
+[Mega.co.nz](https://mega.nz/login)
+
+[PDF spojování](https://www.pdfmerge.com/)
+
 
 
 ##### Odstávky ČEZ: 
